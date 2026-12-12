@@ -2,6 +2,16 @@
 
 [下载 v1.0.0 工具包](https://github.com/taozhejun/cxp-toolkit/releases/download/v1.0.0/cxp-toolkit.zip) · [全部版本](https://github.com/taozhejun/cxp-toolkit/releases) · [MIT](LICENSE)
 
+## 支持版本与验证范围
+
+| 项目 | 版本与范围 |
+| --- | --- |
+| 原厂软件 | CX-Programmer **9.73**。项目已有示例在此版本通过原生 F7 编译。 |
+| PLC 机型 | CJ2M CPU35 可直接生成。CP1E、CP1H、CP2E 需使用[对应型号模板](generated/Template)。 |
+| 运行环境 | Windows，64 位 Python 3.11，`dclimplode==0.0.1.0`。 |
+
+本版通过 14 项离线单元测试。原生编译记录仅覆盖已测试的示例，其他编辑器版本和 CPU 组合需另行验证。
+
 用 JSON 描述梯形图，生成可交给 CX-Programmer 打开、编译的 `.cxp` 工程。默认目标是 CJ2M CPU35。生成过程无需启动编辑器或加载 COM。
 
 ## 第一次运行
