@@ -1,0 +1,8 @@
+{
+  "name": "AddDecimalDemo",
+  "rungs": [
+    {"contacts": [{"op": "LD", "address": "0.00"}], "move": {"source": "&10", "destination": "D100"}},
+    {"contacts": [{"op": "LD", "address": "0.00"}], "move": {"source": "&20", "destination": "D101"}},
+    {"contacts": [{"op": "LD", "address": "0.00"}], "add": {"left": "D100", "right": "D101", "destination": "D102"}}
+  ]
+}

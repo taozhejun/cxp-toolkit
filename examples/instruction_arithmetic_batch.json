@@ -1,0 +1,1609 @@
+{
+  "name": "InstructionArithmeticBatch",
+  "rungs": [
+    {
+      "comment": "初始化 有符号16位输入20 第1字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "&20",
+        "destination": "D2200"
+      }
+    },
+    {
+      "comment": "初始化 16位除数及加数7 修改为0可验证除零标志 第1字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "&7",
+        "destination": "D2201"
+      }
+    },
+    {
+      "comment": "初始化 无符号16位输入60000 第1字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "&60000",
+        "destination": "D2202"
+      }
+    },
+    {
+      "comment": "初始化 有符号16位输入负20 第1字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "&65516",
+        "destination": "D2203"
+      }
+    },
+    {
+      "comment": "初始化 进位边界原始字65535 第1字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "&65535",
+        "destination": "D2204"
+      }
+    },
+    {
+      "comment": "初始化 进借位边界输入1 第1字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "&1",
+        "destination": "D2205"
+      }
+    },
+    {
+      "comment": "初始化 借位边界输入0 第1字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "&0",
+        "destination": "D2206"
+      }
+    },
+    {
+      "comment": "初始化 32位输入65536 第1字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "&0",
+        "destination": "D2210"
+      }
+    },
+    {
+      "comment": "初始化 32位输入65536 第2字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "&1",
+        "destination": "D2211"
+      }
+    },
+    {
+      "comment": "初始化 32位输入7 第1字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "&7",
+        "destination": "D2212"
+      }
+    },
+    {
+      "comment": "初始化 32位输入7 第2字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "&0",
+        "destination": "D2213"
+      }
+    },
+    {
+      "comment": "初始化 32位乘数65536 第1字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "&0",
+        "destination": "D2214"
+      }
+    },
+    {
+      "comment": "初始化 32位乘数65536 第2字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "&1",
+        "destination": "D2215"
+      }
+    },
+    {
+      "comment": "初始化 BCD输入20 第1字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "#0020",
+        "destination": "D2220"
+      }
+    },
+    {
+      "comment": "初始化 BCD输入7 第1字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "#0007",
+        "destination": "D2221"
+      }
+    },
+    {
+      "comment": "初始化 双字BCD输入65536 第1字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "#5536",
+        "destination": "D2222"
+      }
+    },
+    {
+      "comment": "初始化 双字BCD输入65536 第2字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "#0006",
+        "destination": "D2223"
+      }
+    },
+    {
+      "comment": "初始化 双字BCD输入7 第1字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "#0007",
+        "destination": "D2224"
+      }
+    },
+    {
+      "comment": "初始化 双字BCD输入7 第2字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "#0000",
+        "destination": "D2225"
+      }
+    },
+    {
+      "comment": "初始化 双字BCD乘数65536 第1字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "#5536",
+        "destination": "D2226"
+      }
+    },
+    {
+      "comment": "初始化 双字BCD乘数65536 第2字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "#0006",
+        "destination": "D2227"
+      }
+    },
+    {
+      "comment": "初始化 浮点输入1.5 第1字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "&0",
+        "destination": "D2240"
+      }
+    },
+    {
+      "comment": "初始化 浮点输入1.5 第2字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "&16320",
+        "destination": "D2241"
+      }
+    },
+    {
+      "comment": "初始化 浮点输入0.5 第1字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "&0",
+        "destination": "D2242"
+      }
+    },
+    {
+      "comment": "初始化 浮点输入0.5 第2字",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.01"
+        }
+      ],
+      "move": {
+        "source": "&16128",
+        "destination": "D2243"
+      }
+    },
+    {
+      "comment": "一：16位二进制与有符号区别 + 结果从D2300开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "+",
+        "left": "D2200",
+        "right": "D2201",
+        "destination": "D2300"
+      }
+    },
+    {
+      "comment": "一：16位二进制与有符号区别 - 结果从D2301开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "-",
+        "left": "D2200",
+        "right": "D2201",
+        "destination": "D2301"
+      }
+    },
+    {
+      "comment": "一：16位二进制与有符号区别 * 结果从D2302开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "*",
+        "left": "D2200",
+        "right": "D2201",
+        "destination": "D2302"
+      }
+    },
+    {
+      "comment": "一：16位二进制与有符号区别 / 结果从D2304开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "/",
+        "left": "D2200",
+        "right": "D2201",
+        "destination": "D2304"
+      }
+    },
+    {
+      "comment": "有符号16位除法错误标志 紧随运算捕获",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        },
+        {
+          "op": "AND",
+          "address": "P_ER"
+        }
+      ],
+      "output": "212.02"
+    },
+    {
+      "comment": "一：16位二进制与有符号区别 *U 结果从D2306开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "*U",
+        "left": "D2202",
+        "right": "D2201",
+        "destination": "D2306"
+      }
+    },
+    {
+      "comment": "一：16位二进制与有符号区别 /U 结果从D2308开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "/U",
+        "left": "D2202",
+        "right": "D2201",
+        "destination": "D2308"
+      }
+    },
+    {
+      "comment": "无符号16位除法错误标志 紧随运算捕获",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        },
+        {
+          "op": "AND",
+          "address": "P_ER"
+        }
+      ],
+      "output": "212.03"
+    },
+    {
+      "comment": "一：16位二进制与有符号区别 * 结果从D2310开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "*",
+        "left": "D2203",
+        "right": "D2201",
+        "destination": "D2310"
+      }
+    },
+    {
+      "comment": "二：16位进位与借位 +C CY输入0 结果从D2320开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "+C",
+        "left": "D2200",
+        "right": "D2201",
+        "destination": "D2320",
+        "carry_in": 0
+      }
+    },
+    {
+      "comment": "二：16位进位与借位 +C CY输入1 结果从D2321开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "+C",
+        "left": "D2200",
+        "right": "D2201",
+        "destination": "D2321",
+        "carry_in": 1
+      }
+    },
+    {
+      "comment": "二：16位进位与借位 -C CY输入0 结果从D2322开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "-C",
+        "left": "D2200",
+        "right": "D2201",
+        "destination": "D2322",
+        "carry_in": 0
+      }
+    },
+    {
+      "comment": "二：16位进位与借位 -C CY输入1 结果从D2323开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "-C",
+        "left": "D2200",
+        "right": "D2201",
+        "destination": "D2323",
+        "carry_in": 1
+      }
+    },
+    {
+      "comment": "二：16位进位与借位 +C CY输入0 结果从D2324开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "+C",
+        "left": "D2204",
+        "right": "D2205",
+        "destination": "D2324",
+        "carry_in": 0
+      }
+    },
+    {
+      "comment": "加法产生的进位 紧随运算捕获",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        },
+        {
+          "op": "AND",
+          "address": "P_CY"
+        }
+      ],
+      "output": "212.00"
+    },
+    {
+      "comment": "二：16位进位与借位 -C CY输入0 结果从D2325开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "-C",
+        "left": "D2206",
+        "right": "D2205",
+        "destination": "D2325",
+        "carry_in": 0
+      }
+    },
+    {
+      "comment": "减法产生的借位 紧随运算捕获",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        },
+        {
+          "op": "AND",
+          "address": "P_CY"
+        }
+      ],
+      "output": "212.01"
+    },
+    {
+      "comment": "三：32位二进制与四字结果 +L 结果从D2340开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "+L",
+        "left": "D2210",
+        "right": "D2212",
+        "destination": "D2340"
+      }
+    },
+    {
+      "comment": "三：32位二进制与四字结果 -L 结果从D2342开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "-L",
+        "left": "D2210",
+        "right": "D2212",
+        "destination": "D2342"
+      }
+    },
+    {
+      "comment": "三：32位二进制与四字结果 +CL CY输入0 结果从D2344开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "+CL",
+        "left": "D2210",
+        "right": "D2212",
+        "destination": "D2344",
+        "carry_in": 0
+      }
+    },
+    {
+      "comment": "三：32位二进制与四字结果 +CL CY输入1 结果从D2346开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "+CL",
+        "left": "D2210",
+        "right": "D2212",
+        "destination": "D2346",
+        "carry_in": 1
+      }
+    },
+    {
+      "comment": "三：32位二进制与四字结果 -CL CY输入0 结果从D2348开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "-CL",
+        "left": "D2210",
+        "right": "D2212",
+        "destination": "D2348",
+        "carry_in": 0
+      }
+    },
+    {
+      "comment": "三：32位二进制与四字结果 -CL CY输入1 结果从D2350开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "-CL",
+        "left": "D2210",
+        "right": "D2212",
+        "destination": "D2350",
+        "carry_in": 1
+      }
+    },
+    {
+      "comment": "三：32位二进制与四字结果 *L 结果从D2352开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "*L",
+        "left": "D2210",
+        "right": "D2214",
+        "destination": "D2352"
+      }
+    },
+    {
+      "comment": "三：32位二进制与四字结果 *UL 结果从D2356开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "*UL",
+        "left": "D2210",
+        "right": "D2214",
+        "destination": "D2356"
+      }
+    },
+    {
+      "comment": "三：32位二进制与四字结果 /L 结果从D2360开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "/L",
+        "left": "D2210",
+        "right": "D2212",
+        "destination": "D2360"
+      }
+    },
+    {
+      "comment": "三：32位二进制与四字结果 /UL 结果从D2364开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "/UL",
+        "left": "D2210",
+        "right": "D2212",
+        "destination": "D2364"
+      }
+    },
+    {
+      "comment": "四：单字BCD 全部按十六进制查看 +B 结果从D2380开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "+B",
+        "left": "D2220",
+        "right": "D2221",
+        "destination": "D2380"
+      }
+    },
+    {
+      "comment": "四：单字BCD 全部按十六进制查看 -B 结果从D2381开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "-B",
+        "left": "D2220",
+        "right": "D2221",
+        "destination": "D2381"
+      }
+    },
+    {
+      "comment": "四：单字BCD 全部按十六进制查看 *B 结果从D2382开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "*B",
+        "left": "D2220",
+        "right": "D2221",
+        "destination": "D2382"
+      }
+    },
+    {
+      "comment": "四：单字BCD 全部按十六进制查看 /B 结果从D2384开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "/B",
+        "left": "D2220",
+        "right": "D2221",
+        "destination": "D2384"
+      }
+    },
+    {
+      "comment": "四：单字BCD 全部按十六进制查看 +BC CY输入0 结果从D2386开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "+BC",
+        "left": "D2220",
+        "right": "D2221",
+        "destination": "D2386",
+        "carry_in": 0
+      }
+    },
+    {
+      "comment": "四：单字BCD 全部按十六进制查看 +BC CY输入1 结果从D2387开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "+BC",
+        "left": "D2220",
+        "right": "D2221",
+        "destination": "D2387",
+        "carry_in": 1
+      }
+    },
+    {
+      "comment": "四：单字BCD 全部按十六进制查看 -BC CY输入0 结果从D2388开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "-BC",
+        "left": "D2220",
+        "right": "D2221",
+        "destination": "D2388",
+        "carry_in": 0
+      }
+    },
+    {
+      "comment": "四：单字BCD 全部按十六进制查看 -BC CY输入1 结果从D2389开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "-BC",
+        "left": "D2220",
+        "right": "D2221",
+        "destination": "D2389",
+        "carry_in": 1
+      }
+    },
+    {
+      "comment": "五：双字BCD 全部按地址递增顺序查看十六进制 +BL 结果从D2390开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "+BL",
+        "left": "D2222",
+        "right": "D2224",
+        "destination": "D2390"
+      }
+    },
+    {
+      "comment": "五：双字BCD 全部按地址递增顺序查看十六进制 -BL 结果从D2392开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "-BL",
+        "left": "D2222",
+        "right": "D2224",
+        "destination": "D2392"
+      }
+    },
+    {
+      "comment": "五：双字BCD 全部按地址递增顺序查看十六进制 +BCL CY输入0 结果从D2394开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "+BCL",
+        "left": "D2222",
+        "right": "D2224",
+        "destination": "D2394",
+        "carry_in": 0
+      }
+    },
+    {
+      "comment": "五：双字BCD 全部按地址递增顺序查看十六进制 +BCL CY输入1 结果从D2396开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "+BCL",
+        "left": "D2222",
+        "right": "D2224",
+        "destination": "D2396",
+        "carry_in": 1
+      }
+    },
+    {
+      "comment": "五：双字BCD 全部按地址递增顺序查看十六进制 -BCL CY输入0 结果从D2398开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "-BCL",
+        "left": "D2222",
+        "right": "D2224",
+        "destination": "D2398",
+        "carry_in": 0
+      }
+    },
+    {
+      "comment": "五：双字BCD 全部按地址递增顺序查看十六进制 -BCL CY输入1 结果从D2400开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "-BCL",
+        "left": "D2222",
+        "right": "D2224",
+        "destination": "D2400",
+        "carry_in": 1
+      }
+    },
+    {
+      "comment": "五：双字BCD 全部按地址递增顺序查看十六进制 *BL 结果从D2402开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "*BL",
+        "left": "D2222",
+        "right": "D2226",
+        "destination": "D2402"
+      }
+    },
+    {
+      "comment": "五：双字BCD 全部按地址递增顺序查看十六进制 /BL 结果从D2406开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "/BL",
+        "left": "D2222",
+        "right": "D2224",
+        "destination": "D2406"
+      }
+    },
+    {
+      "comment": "六：32位浮点 REAL显示 +F 结果从D2420开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "+F",
+        "left": "D2240",
+        "right": "D2242",
+        "destination": "D2420"
+      }
+    },
+    {
+      "comment": "六：32位浮点 REAL显示 -F 结果从D2422开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "-F",
+        "left": "D2240",
+        "right": "D2242",
+        "destination": "D2422"
+      }
+    },
+    {
+      "comment": "六：32位浮点 REAL显示 *F 结果从D2424开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "*F",
+        "left": "D2240",
+        "right": "D2242",
+        "destination": "D2424"
+      }
+    },
+    {
+      "comment": "六：32位浮点 REAL显示 /F 结果从D2426开始",
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "22.00"
+        }
+      ],
+      "arithmetic": {
+        "instruction": "/F",
+        "left": "D2240",
+        "right": "D2242",
+        "destination": "D2426"
+      }
+    }
+  ],
+  "symbols": [
+    {
+      "name": "",
+      "address": "D2200",
+      "type": "INT",
+      "comment": "有符号16位输入20"
+    },
+    {
+      "name": "",
+      "address": "D2201",
+      "type": "INT",
+      "comment": "16位除数及加数7 修改为0可验证除零标志"
+    },
+    {
+      "name": "",
+      "address": "D2202",
+      "type": "UINT",
+      "comment": "无符号16位输入60000"
+    },
+    {
+      "name": "",
+      "address": "D2203",
+      "type": "INT",
+      "comment": "有符号16位输入负20"
+    },
+    {
+      "name": "",
+      "address": "D2204",
+      "type": "UINT",
+      "comment": "进位边界原始字65535"
+    },
+    {
+      "name": "",
+      "address": "D2205",
+      "type": "UINT",
+      "comment": "进借位边界输入1"
+    },
+    {
+      "name": "",
+      "address": "D2206",
+      "type": "UINT",
+      "comment": "借位边界输入0"
+    },
+    {
+      "name": "",
+      "address": "D2210",
+      "type": "DINT",
+      "comment": "32位输入65536"
+    },
+    {
+      "name": "",
+      "address": "D2212",
+      "type": "DINT",
+      "comment": "32位输入7"
+    },
+    {
+      "name": "",
+      "address": "D2214",
+      "type": "DINT",
+      "comment": "32位乘数65536"
+    },
+    {
+      "name": "",
+      "address": "D2220",
+      "type": "WORD",
+      "comment": "BCD输入20"
+    },
+    {
+      "name": "",
+      "address": "D2221",
+      "type": "WORD",
+      "comment": "BCD输入7"
+    },
+    {
+      "name": "",
+      "address": "D2222",
+      "type": "WORD",
+      "comment": "双字BCD输入65536"
+    },
+    {
+      "name": "",
+      "address": "D2223",
+      "type": "WORD",
+      "comment": "双字BCD输入65536 高字"
+    },
+    {
+      "name": "",
+      "address": "D2224",
+      "type": "WORD",
+      "comment": "双字BCD输入7"
+    },
+    {
+      "name": "",
+      "address": "D2225",
+      "type": "WORD",
+      "comment": "双字BCD输入7 高字"
+    },
+    {
+      "name": "",
+      "address": "D2226",
+      "type": "WORD",
+      "comment": "双字BCD乘数65536"
+    },
+    {
+      "name": "",
+      "address": "D2227",
+      "type": "WORD",
+      "comment": "双字BCD乘数65536 高字"
+    },
+    {
+      "name": "",
+      "address": "D2240",
+      "type": "REAL",
+      "comment": "浮点输入1.5"
+    },
+    {
+      "name": "",
+      "address": "D2242",
+      "type": "REAL",
+      "comment": "浮点输入0.5"
+    },
+    {
+      "name": "",
+      "address": "D2300",
+      "type": "INT",
+      "comment": "20加7"
+    },
+    {
+      "name": "",
+      "address": "D2301",
+      "type": "INT",
+      "comment": "20减7"
+    },
+    {
+      "name": "",
+      "address": "D2302",
+      "type": "DINT",
+      "comment": "20乘7"
+    },
+    {
+      "name": "",
+      "address": "D2304",
+      "type": "INT",
+      "comment": "商"
+    },
+    {
+      "name": "",
+      "address": "D2305",
+      "type": "INT",
+      "comment": "余数"
+    },
+    {
+      "name": "",
+      "address": "212.02",
+      "type": "BOOL",
+      "comment": "有符号16位除法错误标志"
+    },
+    {
+      "name": "",
+      "address": "D2306",
+      "type": "UDINT",
+      "comment": "60000乘7"
+    },
+    {
+      "name": "",
+      "address": "D2308",
+      "type": "UINT",
+      "comment": "商"
+    },
+    {
+      "name": "",
+      "address": "D2309",
+      "type": "UINT",
+      "comment": "余数"
+    },
+    {
+      "name": "",
+      "address": "212.03",
+      "type": "BOOL",
+      "comment": "无符号16位除法错误标志"
+    },
+    {
+      "name": "",
+      "address": "D2310",
+      "type": "DINT",
+      "comment": "负20乘7"
+    },
+    {
+      "name": "",
+      "address": "D2320",
+      "type": "INT",
+      "comment": "带进位或借位的16位结果"
+    },
+    {
+      "name": "",
+      "address": "D2321",
+      "type": "INT",
+      "comment": "带进位或借位的16位结果"
+    },
+    {
+      "name": "",
+      "address": "D2322",
+      "type": "INT",
+      "comment": "带进位或借位的16位结果"
+    },
+    {
+      "name": "",
+      "address": "D2323",
+      "type": "INT",
+      "comment": "带进位或借位的16位结果"
+    },
+    {
+      "name": "",
+      "address": "D2324",
+      "type": "UINT",
+      "comment": "65535加1低字结果"
+    },
+    {
+      "name": "",
+      "address": "212.00",
+      "type": "BOOL",
+      "comment": "加法产生的进位"
+    },
+    {
+      "name": "",
+      "address": "D2325",
+      "type": "UINT",
+      "comment": "0减1低字结果"
+    },
+    {
+      "name": "",
+      "address": "212.01",
+      "type": "BOOL",
+      "comment": "减法产生的借位"
+    },
+    {
+      "name": "",
+      "address": "D2340",
+      "type": "DINT",
+      "comment": "32位加法"
+    },
+    {
+      "name": "",
+      "address": "D2342",
+      "type": "DINT",
+      "comment": "32位减法"
+    },
+    {
+      "name": "",
+      "address": "D2344",
+      "type": "DINT",
+      "comment": "32位带进位或借位结果"
+    },
+    {
+      "name": "",
+      "address": "D2346",
+      "type": "DINT",
+      "comment": "32位带进位或借位结果"
+    },
+    {
+      "name": "",
+      "address": "D2348",
+      "type": "DINT",
+      "comment": "32位带进位或借位结果"
+    },
+    {
+      "name": "",
+      "address": "D2350",
+      "type": "DINT",
+      "comment": "32位带进位或借位结果"
+    },
+    {
+      "name": "",
+      "address": "D2352",
+      "type": "UINT",
+      "comment": "结果第1字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2353",
+      "type": "UINT",
+      "comment": "结果第2字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2354",
+      "type": "UINT",
+      "comment": "结果第3字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2355",
+      "type": "UINT",
+      "comment": "结果第4字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2356",
+      "type": "UINT",
+      "comment": "结果第1字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2357",
+      "type": "UINT",
+      "comment": "结果第2字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2358",
+      "type": "UINT",
+      "comment": "结果第3字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2359",
+      "type": "UINT",
+      "comment": "结果第4字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2360",
+      "type": "DINT",
+      "comment": "双字商"
+    },
+    {
+      "name": "",
+      "address": "D2362",
+      "type": "DINT",
+      "comment": "双字余数"
+    },
+    {
+      "name": "",
+      "address": "D2364",
+      "type": "UDINT",
+      "comment": "双字商"
+    },
+    {
+      "name": "",
+      "address": "D2366",
+      "type": "UDINT",
+      "comment": "双字余数"
+    },
+    {
+      "name": "",
+      "address": "D2380",
+      "type": "WORD",
+      "comment": "结果第1字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2381",
+      "type": "WORD",
+      "comment": "结果第1字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2382",
+      "type": "WORD",
+      "comment": "结果第1字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2383",
+      "type": "WORD",
+      "comment": "结果第2字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2384",
+      "type": "WORD",
+      "comment": "结果第1字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2385",
+      "type": "WORD",
+      "comment": "结果第2字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2386",
+      "type": "WORD",
+      "comment": "结果第1字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2387",
+      "type": "WORD",
+      "comment": "结果第1字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2388",
+      "type": "WORD",
+      "comment": "结果第1字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2389",
+      "type": "WORD",
+      "comment": "结果第1字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2390",
+      "type": "WORD",
+      "comment": "结果第1字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2391",
+      "type": "WORD",
+      "comment": "结果第2字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2392",
+      "type": "WORD",
+      "comment": "结果第1字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2393",
+      "type": "WORD",
+      "comment": "结果第2字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2394",
+      "type": "WORD",
+      "comment": "结果第1字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2395",
+      "type": "WORD",
+      "comment": "结果第2字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2396",
+      "type": "WORD",
+      "comment": "结果第1字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2397",
+      "type": "WORD",
+      "comment": "结果第2字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2398",
+      "type": "WORD",
+      "comment": "结果第1字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2399",
+      "type": "WORD",
+      "comment": "结果第2字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2400",
+      "type": "WORD",
+      "comment": "结果第1字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2401",
+      "type": "WORD",
+      "comment": "结果第2字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2402",
+      "type": "WORD",
+      "comment": "结果第1字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2403",
+      "type": "WORD",
+      "comment": "结果第2字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2404",
+      "type": "WORD",
+      "comment": "结果第3字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2405",
+      "type": "WORD",
+      "comment": "结果第4字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2406",
+      "type": "WORD",
+      "comment": "结果第1字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2407",
+      "type": "WORD",
+      "comment": "结果第2字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2408",
+      "type": "WORD",
+      "comment": "结果第3字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2409",
+      "type": "WORD",
+      "comment": "结果第4字 从低字到高字"
+    },
+    {
+      "name": "",
+      "address": "D2420",
+      "type": "REAL",
+      "comment": "浮点运算结果"
+    },
+    {
+      "name": "",
+      "address": "D2422",
+      "type": "REAL",
+      "comment": "浮点运算结果"
+    },
+    {
+      "name": "",
+      "address": "D2424",
+      "type": "REAL",
+      "comment": "浮点运算结果"
+    },
+    {
+      "name": "",
+      "address": "D2426",
+      "type": "REAL",
+      "comment": "浮点运算结果"
+    },
+    {
+      "name": "",
+      "address": "22.00",
+      "type": "BOOL",
+      "comment": "算术批次运行开关 ON持续计算 OFF结果保持"
+    },
+    {
+      "name": "",
+      "address": "22.01",
+      "type": "BOOL",
+      "comment": "输入初始化 运行前ON一次再OFF 修改输入前必须OFF"
+    }
+  ]
+}

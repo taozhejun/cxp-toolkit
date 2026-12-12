@@ -1,0 +1,54 @@
+{
+  "name": "IndirectAddressingDemo",
+  "rungs": [
+    {
+      "comment": "初始化 BCD间接指针0500指向D500",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "#0500", "destination": "D100"}
+    },
+    {
+      "comment": "初始化 二进制间接指针501指向D501",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&501", "destination": "D101"}
+    },
+    {
+      "comment": "初始化 间接读取目标D500为1234",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&1234", "destination": "D500"}
+    },
+    {
+      "comment": "初始化 间接写入目标D501为0",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&0", "destination": "D501"}
+    },
+    {
+      "comment": "初始化 间接写入源D210为5678",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&5678", "destination": "D210"}
+    },
+    {
+      "comment": "22.00上升沿产生执行脉冲",
+      "contacts": [{"op": "LD", "address": "22.00"}],
+      "pulse": "30.00"
+    },
+    {
+      "comment": "MOV 通过BCD间接指针读取D500到D200",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "move": {"source": "*D100", "destination": "D200"}
+    },
+    {
+      "comment": "MOV 通过二进制间接指针把D210写入D501",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "move": {"source": "D210", "destination": "@D101"}
+    }
+  ],
+  "symbols": [
+    {"name": "", "address": "30.00", "type": "BOOL", "comment": "执行单脉冲"},
+    {"name": "", "address": "D100", "type": "UINT", "comment": "BCD间接指针0500"},
+    {"name": "", "address": "D101", "type": "UINT", "comment": "二进制间接指针501"},
+    {"name": "", "address": "D200", "type": "UINT", "comment": "间接读取结果1234"},
+    {"name": "", "address": "D210", "type": "UINT", "comment": "间接写入源5678"},
+    {"name": "", "address": "D500", "type": "UINT", "comment": "间接读取目标1234"},
+    {"name": "", "address": "D501", "type": "UINT", "comment": "间接写入目标5678"}
+  ]
+}

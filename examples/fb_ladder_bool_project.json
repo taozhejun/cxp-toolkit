@@ -1,0 +1,31 @@
+{
+  "definition": "BoolLatchLogic",
+  "language": "ladder",
+  "comment": "单触点布尔逻辑功能块",
+  "inputs": [
+    {"name": "Enable", "type": "BOOL", "address": "0.00", "comment": "布尔输入"}
+  ],
+  "outputs": [
+    {"name": "Result", "type": "BOOL", "address": "100.00", "comment": "布尔输出"}
+  ],
+  "locals": [],
+  "ladder": {
+    "logic": {
+      "output": "Result",
+      "comment": "Enable驱动Result",
+      "contacts": [
+        {"name": "Enable", "not": false, "and": false}
+      ]
+    }
+  },
+  "instances": [
+    {
+      "name": "BoolLogic_A",
+      "bindings": {"Enable": "0.00", "Result": "100.00"}
+    },
+    {
+      "name": "BoolLogic_B",
+      "bindings": {"Enable": "0.01", "Result": "100.01"}
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "ModelBaseline",
+  "rungs": [
+    {
+      "contacts": [{"op": "LDNOT", "address": "0.00"}],
+      "output": "100.00",
+      "comment": "Model baseline: output is inverse of input"
+    }
+  ]
+}

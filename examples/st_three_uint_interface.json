@@ -1,0 +1,16 @@
+{
+  "comment": "ST三输入UINT验证 D310为总和 D311为最大值",
+  "source": "custom_three_uint.st",
+  "inputs": [
+    {"name": "Input", "type": "UINT", "address": "D300", "comment": "ST三输入第一加数"},
+    {"name": "Input2", "type": "UINT", "address": "D301", "comment": "ST三输入第二加数"},
+    {"name": "Input3", "type": "UINT", "address": "D302", "comment": "ST三输入第三加数"}
+  ],
+  "outputs": [
+    {"name": "Output", "type": "UINT", "address": "D310", "comment": "ST三输入之和"},
+    {"name": "Output2", "type": "UINT", "address": "D311", "comment": "ST三输入最大值"}
+  ],
+  "locals": [
+    {"name": "Maximum", "type": "UINT", "comment": "ST最大值局部变量"}
+  ]
+}

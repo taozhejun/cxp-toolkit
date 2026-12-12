@@ -1,0 +1,17 @@
+{
+  "name": "StepCountDemo",
+  "rungs": [
+    {"comment": "加一按钮：0.00上升沿产生100.00单扫描脉冲", "contacts": [{"op": "LD", "address": "0.00"}], "pulse": "100.00"},
+    {"comment": "二进制递增：每个上升沿将D100加一 持续按住不重复计数", "contacts": [{"op": "LD", "address": "100.00"}], "increment": "D100"},
+    {"comment": "减一按钮：0.01上升沿产生100.01单扫描脉冲", "contacts": [{"op": "LD", "address": "0.01"}], "pulse": "100.01"},
+    {"comment": "二进制递减：每个上升沿将D101减一 持续按住不重复计数", "contacts": [{"op": "LD", "address": "100.01"}], "decrement": "D101"}
+  ],
+  "symbols": [
+    {"name": "", "address": "0.00", "type": "BOOL", "comment": "加一测试按钮"},
+    {"name": "", "address": "0.01", "type": "BOOL", "comment": "减一测试按钮"},
+    {"name": "", "address": "100.00", "type": "BOOL", "comment": "加一单扫描脉冲"},
+    {"name": "", "address": "100.01", "type": "BOOL", "comment": "减一单扫描脉冲"},
+    {"name": "", "address": "D100", "type": "UINT", "comment": "二进制递增值 测试前手动设为10"},
+    {"name": "", "address": "D101", "type": "UINT", "comment": "二进制递减值 测试前手动设为10"}
+  ]
+}

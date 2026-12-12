@@ -1,0 +1,253 @@
+{
+  "name": "CompareBatch_v1",
+  "rungs": [
+    {
+      "contacts": [
+        {
+          "op": "LD=",
+          "left": "D3600",
+          "right": "D3601"
+        }
+      ],
+      "output": "215.00",
+      "comment": "LD= unsigned comparison"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "25.00"
+        },
+        {
+          "op": "AND=",
+          "left": "D3600",
+          "right": "D3601"
+        }
+      ],
+      "output": "216.00",
+      "comment": "AND= unsigned comparison"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD<>",
+          "left": "D3600",
+          "right": "D3601"
+        }
+      ],
+      "output": "215.01",
+      "comment": "LD<> unsigned comparison"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "25.00"
+        },
+        {
+          "op": "AND<>",
+          "left": "D3600",
+          "right": "D3601"
+        }
+      ],
+      "output": "216.01",
+      "comment": "AND<> unsigned comparison"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD>",
+          "left": "D3600",
+          "right": "D3601"
+        }
+      ],
+      "output": "215.02",
+      "comment": "LD> unsigned comparison"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "25.00"
+        },
+        {
+          "op": "AND>",
+          "left": "D3600",
+          "right": "D3601"
+        }
+      ],
+      "output": "216.02",
+      "comment": "AND> unsigned comparison"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD>=",
+          "left": "D3600",
+          "right": "D3601"
+        }
+      ],
+      "output": "215.03",
+      "comment": "LD>= unsigned comparison"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "25.00"
+        },
+        {
+          "op": "AND>=",
+          "left": "D3600",
+          "right": "D3601"
+        }
+      ],
+      "output": "216.03",
+      "comment": "AND>= unsigned comparison"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD<",
+          "left": "D3600",
+          "right": "D3601"
+        }
+      ],
+      "output": "215.04",
+      "comment": "LD< unsigned comparison"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "25.00"
+        },
+        {
+          "op": "AND<",
+          "left": "D3600",
+          "right": "D3601"
+        }
+      ],
+      "output": "216.04",
+      "comment": "AND< unsigned comparison"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD<=",
+          "left": "D3600",
+          "right": "D3601"
+        }
+      ],
+      "output": "215.05",
+      "comment": "LD<= unsigned comparison"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "25.00"
+        },
+        {
+          "op": "AND<=",
+          "left": "D3600",
+          "right": "D3601"
+        }
+      ],
+      "output": "216.05",
+      "comment": "AND<= unsigned comparison"
+    }
+  ],
+  "symbols": [
+    {
+      "name": "",
+      "address": "25.00",
+      "type": "BOOL",
+      "comment": "Comparison permission"
+    },
+    {
+      "name": "",
+      "address": "D3600",
+      "type": "UINT",
+      "comment": "Left unsigned value"
+    },
+    {
+      "name": "",
+      "address": "D3601",
+      "type": "UINT",
+      "comment": "Right unsigned value"
+    },
+    {
+      "name": "",
+      "address": "215.00",
+      "type": "BOOL",
+      "comment": "LD= result"
+    },
+    {
+      "name": "",
+      "address": "216.00",
+      "type": "BOOL",
+      "comment": "AND= result"
+    },
+    {
+      "name": "",
+      "address": "215.01",
+      "type": "BOOL",
+      "comment": "LD<> result"
+    },
+    {
+      "name": "",
+      "address": "216.01",
+      "type": "BOOL",
+      "comment": "AND<> result"
+    },
+    {
+      "name": "",
+      "address": "215.02",
+      "type": "BOOL",
+      "comment": "LD> result"
+    },
+    {
+      "name": "",
+      "address": "216.02",
+      "type": "BOOL",
+      "comment": "AND> result"
+    },
+    {
+      "name": "",
+      "address": "215.03",
+      "type": "BOOL",
+      "comment": "LD>= result"
+    },
+    {
+      "name": "",
+      "address": "216.03",
+      "type": "BOOL",
+      "comment": "AND>= result"
+    },
+    {
+      "name": "",
+      "address": "215.04",
+      "type": "BOOL",
+      "comment": "LD< result"
+    },
+    {
+      "name": "",
+      "address": "216.04",
+      "type": "BOOL",
+      "comment": "AND< result"
+    },
+    {
+      "name": "",
+      "address": "215.05",
+      "type": "BOOL",
+      "comment": "LD<= result"
+    },
+    {
+      "name": "",
+      "address": "216.05",
+      "type": "BOOL",
+      "comment": "AND<= result"
+    }
+  ]
+}

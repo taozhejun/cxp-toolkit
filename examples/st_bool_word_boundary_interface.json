@@ -1,0 +1,27 @@
+{
+  "comment": "ST共17个BOOL变量验证 204.00多数表决 204.01偶数个输入接通",
+  "source": "custom_bool_word_boundary.st",
+  "inputs": [
+    {"name": "Input", "type": "BOOL", "address": "4.00", "comment": "17位布尔测试 第一输入"},
+    {"name": "Input2", "type": "BOOL", "address": "4.01", "comment": "17位布尔测试 第二输入"},
+    {"name": "Input3", "type": "BOOL", "address": "4.02", "comment": "17位布尔测试 第三输入"}
+  ],
+  "outputs": [
+    {"name": "Output", "type": "BOOL", "address": "204.00", "comment": "局部变量计算的多数表决"},
+    {"name": "Output2", "type": "BOOL", "address": "204.01", "comment": "最后一个局部变量 偶数个输入接通时为真"}
+  ],
+  "locals": [
+    {"name": "Stage01", "type": "BOOL", "comment": "第一输入的局部副本"},
+    {"name": "Stage02", "type": "BOOL", "comment": "第二输入的局部副本"},
+    {"name": "Stage03", "type": "BOOL", "comment": "第三输入的局部副本"},
+    {"name": "Stage04", "type": "BOOL", "comment": "第一与第二输入同时接通"},
+    {"name": "Stage05", "type": "BOOL", "comment": "第二与第三输入同时接通"},
+    {"name": "Stage06", "type": "BOOL", "comment": "第一与第三输入同时接通"},
+    {"name": "Stage07", "type": "BOOL", "comment": "多数表决中间结果"},
+    {"name": "Stage08", "type": "BOOL", "comment": "多数表决结果"},
+    {"name": "Stage09", "type": "BOOL", "comment": "第一与第二输入异或"},
+    {"name": "Stage10", "type": "BOOL", "comment": "三输入异或结果"},
+    {"name": "Stage11", "type": "BOOL", "comment": "三输入异或结果取反"},
+    {"name": "Stage12", "type": "BOOL", "comment": "第十七个声明变量 输出偶数表决结果"}
+  ]
+}

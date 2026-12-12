@@ -1,0 +1,21 @@
+{
+  "name": "CompareSixDemo",
+  "rungs": [
+    {"comment": "无符号大于：D100大于D101时100.00接通", "contacts": [{"op": "LD>", "left": "D100", "right": "D101"}], "output": "100.00"},
+    {"comment": "无符号等于：D100等于D101时100.01接通", "contacts": [{"op": "LD=", "left": "D100", "right": "D101"}], "output": "100.01"},
+    {"comment": "无符号小于：D100小于D101时100.02接通", "contacts": [{"op": "LD<", "left": "D100", "right": "D101"}], "output": "100.02"},
+    {"comment": "无符号大于等于：D100大于或等于D101时100.03接通", "contacts": [{"op": "LD>=", "left": "D100", "right": "D101"}], "output": "100.03"},
+    {"comment": "无符号小于等于：D100小于或等于D101时100.04接通", "contacts": [{"op": "LD<=", "left": "D100", "right": "D101"}], "output": "100.04"},
+    {"comment": "无符号不等于：D100不等于D101时100.05接通", "contacts": [{"op": "LD<>", "left": "D100", "right": "D101"}], "output": "100.05"}
+  ],
+  "symbols": [
+    {"name": "", "address": "D100", "type": "UINT", "comment": "比较左操作数 手动写入十进制测试值"},
+    {"name": "", "address": "D101", "type": "UINT", "comment": "比较右操作数 手动写入十进制测试值"},
+    {"name": "", "address": "100.00", "type": "BOOL", "comment": "大于结果"},
+    {"name": "", "address": "100.01", "type": "BOOL", "comment": "等于结果"},
+    {"name": "", "address": "100.02", "type": "BOOL", "comment": "小于结果"},
+    {"name": "", "address": "100.03", "type": "BOOL", "comment": "大于等于结果"},
+    {"name": "", "address": "100.04", "type": "BOOL", "comment": "小于等于结果"},
+    {"name": "", "address": "100.05", "type": "BOOL", "comment": "不等于结果"}
+  ]
+}

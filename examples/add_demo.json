@@ -1,0 +1,8 @@
+{
+  "name": "AddDemo",
+  "rungs": [
+    {"contacts": [{"op": "LD", "address": "0.00"}], "move": {"source": "#000A", "destination": "D100"}},
+    {"contacts": [{"op": "LD", "address": "0.00"}], "move": {"source": "#0014", "destination": "D101"}},
+    {"contacts": [{"op": "LD", "address": "0.00"}], "add": {"left": "D100", "right": "D101", "destination": "D102"}}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "ContactLogicDemo",
+  "rungs": [
+    {"contacts": [{"op": "LD", "address": "0.00"}, {"op": "AND", "address": "0.01"}], "output": "100.00"},
+    {"contacts": [{"op": "LD", "address": "1.00"}, {"op": "OR", "address": "1.01"}], "output": "101.00"},
+    {"contacts": [{"op": "LDNOT", "address": "2.00"}], "output": "102.00"},
+    {"contacts": [{"op": "LD", "address": "3.00"}, {"op": "OR", "address": "103.00"}, {"op": "ANDNOT", "address": "3.01"}], "output": "103.00"}
+  ]
+}

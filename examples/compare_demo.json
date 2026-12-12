@@ -1,0 +1,10 @@
+{
+  "name": "CompareDemo",
+  "rungs": [
+    {"contacts": [{"op": "LD", "address": "0.00"}], "move": {"source": "&50", "destination": "D100"}},
+    {"contacts": [{"op": "LD", "address": "0.00"}], "move": {"source": "&20", "destination": "D101"}},
+    {"contacts": [{"op": "LD>", "left": "D100", "right": "D101"}], "output": "100.00"},
+    {"contacts": [{"op": "LD=", "left": "D100", "right": "D101"}], "output": "100.01"},
+    {"contacts": [{"op": "LD<", "left": "D100", "right": "D101"}], "output": "100.02"}
+  ]
+}

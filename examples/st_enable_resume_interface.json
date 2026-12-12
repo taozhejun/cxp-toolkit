@@ -1,0 +1,21 @@
+{
+  "comment": "ST最后一轮 EN为5.02 触发5.00 复位5.01 步长D500 累计D510 次数D511",
+  "source": "custom_mixed_accumulator.st",
+  "storage_words": 16,
+  "enable_address": "5.02",
+  "inputs": [
+    {"name": "Input", "type": "BOOL", "address": "5.00", "comment": "BOOL触发 上升沿累加一次"},
+    {"name": "Input2", "type": "UINT", "address": "D500", "comment": "UINT累加步长 使用十进制"},
+    {"name": "Input3", "type": "BOOL", "address": "5.01", "comment": "BOOL复位 ON清零 正常运行需OFF"}
+  ],
+  "outputs": [
+    {"name": "Output", "type": "UINT", "address": "D510", "comment": "UINT累计值"},
+    {"name": "Output2", "type": "BOOL", "address": "205.00", "comment": "BOOL累计值大于零时ON"},
+    {"name": "Output3", "type": "UINT", "address": "D511", "comment": "UINT有效触发次数"}
+  ],
+  "locals": [
+    {"name": "Previous", "type": "BOOL", "comment": "上次实际执行时的触发状态"},
+    {"name": "Total", "type": "UINT", "comment": "内部累计值状态"},
+    {"name": "Counter", "type": "UINT", "comment": "内部触发次数状态"}
+  ]
+}

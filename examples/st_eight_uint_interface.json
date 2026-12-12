@@ -1,0 +1,25 @@
+{
+  "comment": "ST八输入八输出UINT倒序映射 D400至D407对应D417至D410",
+  "source": "custom_eight_uint.st",
+  "inputs": [
+    {"name": "Input", "type": "UINT", "address": "D400", "comment": "第一输入 对应D417"},
+    {"name": "Input2", "type": "UINT", "address": "D401", "comment": "第二输入 对应D416"},
+    {"name": "Input3", "type": "UINT", "address": "D402", "comment": "第三输入 对应D415"},
+    {"name": "Input4", "type": "UINT", "address": "D403", "comment": "第四输入 对应D414"},
+    {"name": "Input5", "type": "UINT", "address": "D404", "comment": "第五输入 对应D413"},
+    {"name": "Input6", "type": "UINT", "address": "D405", "comment": "第六输入 对应D412"},
+    {"name": "Input7", "type": "UINT", "address": "D406", "comment": "第七输入 对应D411"},
+    {"name": "Input8", "type": "UINT", "address": "D407", "comment": "第八输入 对应D410"}
+  ],
+  "outputs": [
+    {"name": "Output", "type": "UINT", "address": "D410", "comment": "第一输出 跟随D407"},
+    {"name": "Output2", "type": "UINT", "address": "D411", "comment": "第二输出 跟随D406"},
+    {"name": "Output3", "type": "UINT", "address": "D412", "comment": "第三输出 跟随D405"},
+    {"name": "Output4", "type": "UINT", "address": "D413", "comment": "第四输出 跟随D404"},
+    {"name": "Output5", "type": "UINT", "address": "D414", "comment": "第五输出 跟随D403"},
+    {"name": "Output6", "type": "UINT", "address": "D415", "comment": "第六输出 跟随D402"},
+    {"name": "Output7", "type": "UINT", "address": "D416", "comment": "第七输出 跟随D401"},
+    {"name": "Output8", "type": "UINT", "address": "D417", "comment": "第八输出 跟随D400"}
+  ],
+  "locals": []
+}

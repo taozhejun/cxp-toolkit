@@ -1,0 +1,14 @@
+{
+  "comment": "ST三输入BOOL验证 203.00为多数表决 203.01为三输入异或",
+  "source": "custom_three_bool.st",
+  "inputs": [
+    {"name": "Input", "type": "BOOL", "address": "3.00", "comment": "ST三输入布尔第一输入"},
+    {"name": "Input2", "type": "BOOL", "address": "3.01", "comment": "ST三输入布尔第二输入"},
+    {"name": "Input3", "type": "BOOL", "address": "3.02", "comment": "ST三输入布尔第三输入"}
+  ],
+  "outputs": [
+    {"name": "Output", "type": "BOOL", "address": "203.00", "comment": "多数表决 至少两个输入接通"},
+    {"name": "Output2", "type": "BOOL", "address": "203.01", "comment": "三输入异或 奇数个输入接通"}
+  ],
+  "locals": []
+}

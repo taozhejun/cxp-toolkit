@@ -1,0 +1,300 @@
+{
+  "name": "IntegratedControl_v1",
+  "rungs": [
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "26.00"
+        }
+      ],
+      "pulse": "217.04"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "26.03"
+        }
+      ],
+      "pulse": "217.05"
+    },
+    {
+      "keep": {
+        "set": [
+          {
+            "op": "LD",
+            "address": "26.04"
+          }
+        ],
+        "reset": [
+          {
+            "op": "LD",
+            "address": "26.02"
+          },
+          {
+            "op": "ANDNOT",
+            "address": "26.04"
+          }
+        ],
+        "destination": "217.02"
+      }
+    },
+    {
+      "keep": {
+        "set": [
+          {
+            "op": "LD",
+            "address": "217.04"
+          },
+          {
+            "op": "ANDNOT",
+            "address": "217.02"
+          },
+          {
+            "op": "ANDNOT",
+            "address": "C0030"
+          }
+        ],
+        "reset": [
+          {
+            "op": "LD",
+            "address": "26.01"
+          },
+          {
+            "op": "OR",
+            "address": "26.02"
+          },
+          {
+            "op": "OR",
+            "address": "217.02"
+          },
+          {
+            "op": "OR",
+            "address": "C0030"
+          }
+        ],
+        "destination": "217.00"
+      }
+    },
+    {
+      "timer": {
+        "instruction": "TIMX",
+        "number": 30,
+        "preset": "&20",
+        "enable": [
+          {
+            "op": "LD",
+            "address": "217.00"
+          }
+        ]
+      }
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "217.00"
+        },
+        {
+          "op": "AND",
+          "address": "T0030"
+        }
+      ],
+      "output": "217.01"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "217.01"
+        },
+        {
+          "op": "AND",
+          "address": "217.05"
+        },
+        {
+          "op": "ANDNOT",
+          "address": "26.02"
+        }
+      ],
+      "output": "217.06"
+    },
+    {
+      "counter": {
+        "instruction": "CNTX",
+        "number": 30,
+        "preset": "&3",
+        "count": [
+          {
+            "op": "LD",
+            "address": "217.06"
+          }
+        ],
+        "reset": [
+          {
+            "op": "LD",
+            "address": "26.02"
+          }
+        ]
+      }
+    },
+    {
+      "input": "C0030",
+      "output": "217.03"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "217.06"
+        }
+      ],
+      "call": 0
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "P_On"
+        }
+      ],
+      "move": {
+        "source": "T0030",
+        "destination": "D3700"
+      }
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "P_On"
+        }
+      ],
+      "move": {
+        "source": "C0030",
+        "destination": "D3701"
+      }
+    }
+  ],
+  "subroutines": [
+    {
+      "number": 0,
+      "rungs": [
+        {
+          "contacts": [
+            {
+              "op": "LD",
+              "address": "P_On"
+            }
+          ],
+          "increment": "D3702"
+        }
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "name": "",
+      "address": "26.00",
+      "type": "BOOL",
+      "comment": "Start rising edge"
+    },
+    {
+      "name": "",
+      "address": "26.01",
+      "type": "BOOL",
+      "comment": "Stop"
+    },
+    {
+      "name": "",
+      "address": "26.02",
+      "type": "BOOL",
+      "comment": "Batch reset and alarm acknowledge"
+    },
+    {
+      "name": "",
+      "address": "26.03",
+      "type": "BOOL",
+      "comment": "Part sensor"
+    },
+    {
+      "name": "",
+      "address": "26.04",
+      "type": "BOOL",
+      "comment": "Fault input"
+    },
+    {
+      "name": "",
+      "address": "217.00",
+      "type": "BOOL",
+      "comment": "Run latch"
+    },
+    {
+      "name": "",
+      "address": "217.01",
+      "type": "BOOL",
+      "comment": "Ready after two seconds"
+    },
+    {
+      "name": "",
+      "address": "217.02",
+      "type": "BOOL",
+      "comment": "Latched alarm"
+    },
+    {
+      "name": "",
+      "address": "217.03",
+      "type": "BOOL",
+      "comment": "Batch complete"
+    },
+    {
+      "name": "",
+      "address": "217.04",
+      "type": "BOOL",
+      "comment": "Start pulse"
+    },
+    {
+      "name": "",
+      "address": "217.05",
+      "type": "BOOL",
+      "comment": "Raw sensor pulse"
+    },
+    {
+      "name": "",
+      "address": "217.06",
+      "type": "BOOL",
+      "comment": "Accepted part pulse"
+    },
+    {
+      "name": "",
+      "address": "T0030",
+      "type": "BOOL",
+      "comment": "Timer done"
+    },
+    {
+      "name": "",
+      "address": "C0030",
+      "type": "BOOL",
+      "comment": "Counter done"
+    },
+    {
+      "name": "",
+      "address": "D3700",
+      "type": "UINT",
+      "comment": "Timer remaining units of 0.1s"
+    },
+    {
+      "name": "",
+      "address": "D3701",
+      "type": "UINT",
+      "comment": "Batch remaining parts"
+    },
+    {
+      "name": "",
+      "address": "D3702",
+      "type": "UINT",
+      "comment": "Cumulative accepted parts via subroutine"
+    }
+  ]
+}

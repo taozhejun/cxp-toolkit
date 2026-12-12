@@ -1,0 +1,7 @@
+{
+  "name": "TimerDemo",
+  "rungs": [
+    {"contacts": [{"op": "LD", "address": "0.00"}], "timer": {"number": 0, "bcd": "#0030"}},
+    {"input": "T0000", "output": "100.00"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "comment": "ST一输入三输出UINT验证 D330为原值 D331为加一 D332为两倍",
+  "source": "custom_one_in_three_out_uint.st",
+  "inputs": [
+    {"name": "Input", "type": "UINT", "address": "D320", "comment": "ST一输入三输出 测试输入"}
+  ],
+  "outputs": [
+    {"name": "Output", "type": "UINT", "address": "D330", "comment": "第一输出 输入原值"},
+    {"name": "Output2", "type": "UINT", "address": "D331", "comment": "第二输出 输入加一"},
+    {"name": "Output3", "type": "UINT", "address": "D332", "comment": "第三输出 输入的两倍"}
+  ],
+  "locals": []
+}

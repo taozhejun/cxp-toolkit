@@ -1,0 +1,49 @@
+{
+  "name": "SubroutineDemo",
+  "rungs": [
+    {
+      "comment": "初始化 子程序调用次数0",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&0", "destination": "D100"}
+    },
+    {
+      "comment": "22.00上升沿产生调用脉冲",
+      "contacts": [{"op": "LD", "address": "22.00"}],
+      "pulse": "30.00"
+    },
+    {
+      "comment": "调用子程序0",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "call": 0
+    },
+    {
+      "comment": "子程序返回后写主程序标志999",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "move": {"source": "&999", "destination": "D200"}
+    }
+  ],
+  "subroutines": [
+    {
+      "number": 0,
+      "comment": "调用计数子程序",
+      "rungs": [
+        {
+          "comment": "子程序内 调用次数加1",
+          "contacts": [{"op": "LD", "address": "P_On"}],
+          "increment": "D100"
+        },
+        {
+          "comment": "子程序内 写标志123",
+          "contacts": [{"op": "LD", "address": "P_On"}],
+          "move": {"source": "&123", "destination": "D201"}
+        }
+      ]
+    }
+  ],
+  "symbols": [
+    {"name": "", "address": "30.00", "type": "BOOL", "comment": "调用脉冲"},
+    {"name": "", "address": "D100", "type": "UINT", "comment": "子程序调用次数"},
+    {"name": "", "address": "D200", "type": "UINT", "comment": "主程序返回标志999"},
+    {"name": "", "address": "D201", "type": "UINT", "comment": "子程序写入标志123"}
+  ]
+}

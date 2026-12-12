@@ -1,0 +1,27 @@
+{
+  "definition": "ParallelPermit",
+  "language": "ladder",
+  "comment": "两路并联许可功能块",
+  "inputs": [
+    {"name": "PermitA", "type": "BOOL", "address": "0.00", "comment": "许可A"},
+    {"name": "PermitB", "type": "BOOL", "address": "0.01", "comment": "许可B"}
+  ],
+  "outputs": [
+    {"name": "Permitted", "type": "BOOL", "address": "100.00", "comment": "任一许可有效"}
+  ],
+  "locals": [],
+  "ladder": {
+    "logic": {
+      "output": "Permitted",
+      "comment": "PermitA或PermitB驱动Permitted",
+      "contacts": [
+        {"name": "PermitA", "not": false, "and": false},
+        {"name": "PermitB", "not": false, "and": false}
+      ]
+    }
+  },
+  "instances": [
+    {"name": "Parallel_A", "bindings": {"PermitA": "0.00", "PermitB": "0.01", "Permitted": "100.00"}},
+    {"name": "Parallel_B", "bindings": {"PermitA": "0.02", "PermitB": "0.03", "Permitted": "100.01"}}
+  ]
+}

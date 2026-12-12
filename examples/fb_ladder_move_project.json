@@ -1,0 +1,32 @@
+{
+  "definition": "WordTransfer",
+  "language": "ladder",
+  "comment": "单输入MOV字传送功能块",
+  "storage_words": 3,
+  "inputs": [
+    {"name": "Enable", "type": "BOOL", "address": "0.00", "comment": "传送使能"},
+    {"name": "Source", "type": "UINT", "address": "D400", "comment": "源字"}
+  ],
+  "outputs": [
+    {"name": "Destination", "type": "UINT", "address": "D410", "comment": "目标字"}
+  ],
+  "locals": [],
+  "ladder": {
+    "move": {
+      "enable": "Enable",
+      "source": "Source",
+      "destination": "Destination",
+      "comment": "Enable有效时Source传送到Destination"
+    }
+  },
+  "instances": [
+    {
+      "name": "WordTransfer_A",
+      "bindings": {"Enable": "0.00", "Source": "D400", "Destination": "D410"}
+    },
+    {
+      "name": "WordTransfer_B",
+      "bindings": {"Enable": "0.01", "Source": "D401", "Destination": "D411"}
+    }
+  ]
+}

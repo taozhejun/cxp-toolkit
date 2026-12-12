@@ -1,0 +1,45 @@
+{
+  "name": "InterruptDiagnostic",
+  "rungs": [
+    {
+      "comment": "22.01上升沿产生初始化脉冲",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "pulse": "30.00"
+    },
+    {
+      "comment": "初始化 中断计数0",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "move": {"source": "&0", "destination": "D300"}
+    },
+    {
+      "comment": "只设置定时中断间隔值",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "msks": {"n1": 4, "data": "#0010"}
+    },
+    {
+      "comment": "22.03接通时启动定时中断0",
+      "contacts": [{"op": "LD", "address": "22.03"}],
+      "msks": {"n1": 5, "data": "#0001"}
+    },
+    {
+      "comment": "22.02接通时停止定时中断0",
+      "contacts": [{"op": "LD", "address": "22.02"}],
+      "msks": {"n1": 5, "data": "#0000"}
+    }
+  ],
+  "interrupts": [
+    {
+      "task": 2,
+      "name": "IntTask",
+      "comment": "定时中断0任务",
+      "rungs": [
+        {
+          "comment": "中断任务内 计数加1",
+          "contacts": [{"op": "LD", "address": "P_On"}],
+          "increment": "D300"
+        }
+      ]
+    }
+  ],
+  "symbols": []
+}

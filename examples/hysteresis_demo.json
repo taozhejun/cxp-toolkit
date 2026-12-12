@@ -1,0 +1,17 @@
+{
+  "name":"HysteresisDemo",
+  "rungs":[
+    {"comment":"高限置位：D100大于等于20时置位100.00", "contacts":[{"op":"LD>=","left":"D100","right":"&20"}], "set":"100.00"},
+    {"comment":"低限复位：D100小于等于10时复位100.00 11至19保持此前状态", "contacts":[{"op":"LD<=","left":"D100","right":"&10"}], "reset":"100.00"},
+    {"comment":"报警指示：100.01跟随回差保持状态100.00", "input":"100.00", "output":"100.01"},
+    {"comment":"上限状态：D100大于等于20时100.02接通", "contacts":[{"op":"LD>=","left":"D100","right":"&20"}], "output":"100.02"},
+    {"comment":"下限状态：D100小于等于10时100.03接通", "contacts":[{"op":"LD<=","left":"D100","right":"&10"}], "output":"100.03"}
+  ],
+  "symbols":[
+    {"name":"","address":"D100","type":"UINT","comment":"测量值 手动输入十进制测试值"},
+    {"name":"","address":"100.00","type":"BOOL","comment":"回差保持状态 上限20置位 下限10复位"},
+    {"name":"","address":"100.01","type":"BOOL","comment":"报警状态指示"},
+    {"name":"","address":"100.02","type":"BOOL","comment":"当前值达到上限20"},
+    {"name":"","address":"100.03","type":"BOOL","comment":"当前值达到下限10"}
+  ]
+}

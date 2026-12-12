@@ -1,0 +1,59 @@
+{
+  "name": "InstructionCountersBatch",
+  "rungs": [
+    {
+      "comment": "CNT BCD减计数 C0000 计数20.00 复位20.01 设定3",
+      "counter": {"instruction": "CNT", "number": 0, "preset": "#0003",
+        "count": [{"op": "LD", "address": "20.00"}],
+        "reset": [{"op": "LD", "address": "20.01"}]}
+    },
+    {
+      "comment": "CNTX 二进制减计数 C0001 与CNT共用操作 设定3",
+      "counter": {"instruction": "CNTX", "number": 1, "preset": "&3",
+        "count": [{"op": "LD", "address": "20.00"}],
+        "reset": [{"op": "LD", "address": "20.01"}]}
+    },
+    {
+      "comment": "CNTR BCD循环可逆计数 C0002 加20.02 减20.03 复位20.04 同步加减20.05",
+      "counter": {"instruction": "CNTR", "number": 2, "preset": "#0003",
+        "up": [{"op": "LD", "address": "20.02"}, {"op": "OR", "address": "20.05"}],
+        "down": [{"op": "LD", "address": "20.03"}, {"op": "OR", "address": "20.05"}],
+        "reset": [{"op": "LD", "address": "20.04"}]}
+    },
+    {
+      "comment": "CNTRX 二进制循环可逆计数 C0003 与CNTR共用操作 设定3",
+      "counter": {"instruction": "CNTRX", "number": 3, "preset": "&3",
+        "up": [{"op": "LD", "address": "20.02"}, {"op": "OR", "address": "20.05"}],
+        "down": [{"op": "LD", "address": "20.03"}, {"op": "OR", "address": "20.05"}],
+        "reset": [{"op": "LD", "address": "20.04"}]}
+    },
+    {"comment": "CNT完成标志", "input": "C0000", "output": "210.00"},
+    {"comment": "CNTX完成标志", "input": "C0001", "output": "210.01"},
+    {"comment": "CNTR完成标志", "input": "C0002", "output": "210.02"},
+    {"comment": "CNTRX完成标志", "input": "C0003", "output": "210.03"},
+    {"comment": "CNT当前值原样复制到D2000 本轮0至3按十进制读即可", "contacts": [{"op": "LD", "address": "P_On"}], "move": {"source": "C0000", "destination": "D2000"}},
+    {"comment": "CNTX当前值复制到D2001", "contacts": [{"op": "LD", "address": "P_On"}], "move": {"source": "C0001", "destination": "D2001"}},
+    {"comment": "CNTR当前值原样复制到D2002 本轮0至3按十进制读即可", "contacts": [{"op": "LD", "address": "P_On"}], "move": {"source": "C0002", "destination": "D2002"}},
+    {"comment": "CNTRX当前值复制到D2003", "contacts": [{"op": "LD", "address": "P_On"}], "move": {"source": "C0003", "destination": "D2003"}}
+  ],
+  "symbols": [
+    {"name": "", "address": "20.00", "type": "BOOL", "comment": "CNT与CNTX计数输入 OFF变ON减一"},
+    {"name": "", "address": "20.01", "type": "BOOL", "comment": "CNT与CNTX复位 ON时装载3 运行需OFF"},
+    {"name": "", "address": "20.02", "type": "BOOL", "comment": "CNTR与CNTRX加计数输入"},
+    {"name": "", "address": "20.03", "type": "BOOL", "comment": "CNTR与CNTRX减计数输入"},
+    {"name": "", "address": "20.04", "type": "BOOL", "comment": "CNTR与CNTRX复位 ON清零 运行需OFF"},
+    {"name": "", "address": "20.05", "type": "BOOL", "comment": "同一扫描同时产生加减沿 用于验证抵消"},
+    {"name": "", "address": "210.00", "type": "BOOL", "comment": "CNT完成标志 当前值到零"},
+    {"name": "", "address": "210.01", "type": "BOOL", "comment": "CNTX完成标志 当前值到零"},
+    {"name": "", "address": "210.02", "type": "BOOL", "comment": "CNTR完成标志 循环越界产生"},
+    {"name": "", "address": "210.03", "type": "BOOL", "comment": "CNTRX完成标志 循环越界产生"},
+    {"name": "", "address": "C0000", "type": "BOOL", "comment": "CNT原生完成标志"},
+    {"name": "", "address": "C0001", "type": "BOOL", "comment": "CNTX原生完成标志"},
+    {"name": "", "address": "C0002", "type": "BOOL", "comment": "CNTR原生完成标志"},
+    {"name": "", "address": "C0003", "type": "BOOL", "comment": "CNTRX原生完成标志"},
+    {"name": "", "address": "D2000", "type": "WORD", "comment": "CNT当前值 BCD原样复制 本轮范围0至3"},
+    {"name": "", "address": "D2001", "type": "UINT", "comment": "CNTX当前值 二进制"},
+    {"name": "", "address": "D2002", "type": "WORD", "comment": "CNTR当前值 BCD原样复制 本轮范围0至3"},
+    {"name": "", "address": "D2003", "type": "UINT", "comment": "CNTRX当前值 二进制"}
+  ]
+}

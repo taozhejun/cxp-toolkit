@@ -1,0 +1,10 @@
+{
+  "name": "SequenceDemo",
+  "rungs": [
+    {"contacts": [{"op": "LD", "address": "0.00"}, {"op": "OR", "address": "100.00"}, {"op": "ANDNOT", "address": "0.01"}], "output": "100.00"},
+    {"contacts": [{"op": "LD", "address": "100.00"}], "timer": {"number": 0, "bcd": "#0030"}},
+    {"input": "T0000", "output": "100.01"},
+    {"contacts": [{"op": "LD", "address": "T0000"}], "move": {"source": "#0123", "destination": "D100"}},
+    {"contacts": [{"op": "LD", "address": "T0000"}], "move": {"source": "D100", "destination": "D101"}}
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "name": "BatchDemo",
+  "rungs": [
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "0.00"
+        },
+        {
+          "op": "AND",
+          "address": "0.01"
+        }
+      ],
+      "output": "100.00"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "1.00"
+        },
+        {
+          "op": "OR",
+          "address": "1.01"
+        }
+      ],
+      "output": "101.00"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "2.00"
+        },
+        {
+          "op": "ORNOT",
+          "address": "2.01"
+        }
+      ],
+      "output": "102.00"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "3.00"
+        },
+        {
+          "op": "OR",
+          "address": "3.01"
+        },
+        {
+          "op": "ANDNOT",
+          "address": "3.02"
+        }
+      ],
+      "output": "103.00"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "4.00"
+        },
+        {
+          "op": "OR",
+          "address": "104.00"
+        },
+        {
+          "op": "ANDNOT",
+          "address": "4.01"
+        }
+      ],
+      "output": "104.00"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "5.00"
+        }
+      ],
+      "set": "105.00"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "5.01"
+        }
+      ],
+      "reset": "105.00"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "6.00"
+        }
+      ],
+      "timer": {
+        "number": 0,
+        "bcd": "#0030"
+      }
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "T0000"
+        }
+      ],
+      "output": "106.00"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "7.00"
+        }
+      ],
+      "pulse": "107.00"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "107.00"
+        }
+      ],
+      "move": {
+        "source": "&123",
+        "destination": "D700"
+      }
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "8.00"
+        }
+      ],
+      "falling_pulse": "108.00"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "108.00"
+        }
+      ],
+      "move": {
+        "source": "&456",
+        "destination": "D800"
+      }
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "9.00"
+        }
+      ],
+      "move": {
+        "source": "&50",
+        "destination": "D900"
+      }
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "9.00"
+        }
+      ],
+      "move": {
+        "source": "&20",
+        "destination": "D901"
+      }
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "9.01"
+        }
+      ],
+      "add": {
+        "left": "D900",
+        "right": "D901",
+        "destination": "D902"
+      }
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "9.01"
+        }
+      ],
+      "subtract": {
+        "left": "D900",
+        "right": "D901",
+        "destination": "D903"
+      }
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD>",
+          "left": "D1000",
+          "right": "D1001"
+        }
+      ],
+      "output": "110.00"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD=",
+          "left": "D1000",
+          "right": "D1001"
+        }
+      ],
+      "output": "110.01"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD<",
+          "left": "D1000",
+          "right": "D1001"
+        }
+      ],
+      "output": "110.02"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "11.00"
+        }
+      ],
+      "pulse": "111.00"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "11.00"
+        }
+      ],
+      "falling_pulse": "111.01"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "111.00"
+        }
+      ],
+      "move": {
+        "source": "&111",
+        "destination": "D1100"
+      }
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "111.01"
+        }
+      ],
+      "move": {
+        "source": "&222",
+        "destination": "D1101"
+      }
+    }
+  ]
+}

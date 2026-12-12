@@ -1,0 +1,7 @@
+{
+  "name": "PulseDemo",
+  "rungs": [
+    {"contacts": [{"op": "LD", "address": "0.00"}], "pulse": "100.00"},
+    {"contacts": [{"op": "LD", "address": "100.00"}], "move": {"source": "&123", "destination": "D100"}}
+  ]
+}

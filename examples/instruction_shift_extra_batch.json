@@ -1,0 +1,105 @@
+{
+  "name": "InstructionShiftExtraBatch",
+  "rungs": [
+    {
+      "comment": "初始化 NASL源 十六进制1234",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&4660", "destination": "D3360"}
+    },
+    {
+      "comment": "初始化 NASL控制字 4位",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&4", "destination": "D3361"}
+    },
+    {
+      "comment": "初始化 NASR源 十六进制1234",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&4660", "destination": "D3362"}
+    },
+    {
+      "comment": "初始化 NASR控制字 4位零填充",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&4", "destination": "D3363"}
+    },
+    {
+      "comment": "初始化 WSFT源 十六进制ABCD",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&43981", "destination": "D3364"}
+    },
+    {
+      "comment": "初始化 WSFT起始字 十六进制1111",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&4369", "destination": "D3365"}
+    },
+    {
+      "comment": "初始化 WSFT中间字 十六进制2222",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&8738", "destination": "D3366"}
+    },
+    {
+      "comment": "初始化 WSFT结束字 十六进制3333",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&13107", "destination": "D3367"}
+    },
+    {
+      "comment": "初始化 ASFT控制字 使能且向E移位",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&16384", "destination": "D3368"}
+    },
+    {
+      "comment": "初始化 ASFT起始字0",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&0", "destination": "D3369"}
+    },
+    {
+      "comment": "初始化 ASFT中间字 十六进制2222",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&8738", "destination": "D3370"}
+    },
+    {
+      "comment": "初始化 ASFT结束字0",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&0", "destination": "D3371"}
+    },
+    {
+      "comment": "22.00上升沿产生一个扫描周期的执行脉冲",
+      "contacts": [{"op": "LD", "address": "22.00"}],
+      "pulse": "30.00"
+    },
+    {
+      "comment": "NASL 16位左移4位 1234得2340",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "shift": {"instruction": "NASL", "source": "D3360", "control": "D3361"}
+    },
+    {
+      "comment": "NASR 16位右移4位补0 1234得0123",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "shift": {"instruction": "NASR", "source": "D3362", "control": "D3363"}
+    },
+    {
+      "comment": "WSFT 三字范围移位 ABCD送入起始字",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "shift": {"instruction": "WSFT", "source": "D3364", "start": "D3365", "end": "D3367"}
+    },
+    {
+      "comment": "ASFT 非零字向E移动 2222移到结束字",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "shift": {"instruction": "ASFT", "control": "D3368", "start": "D3369", "end": "D3371"}
+    }
+  ],
+  "symbols": [
+    {"name": "", "address": "30.00", "type": "BOOL", "comment": "执行单脉冲"},
+    {"name": "", "address": "D3360", "type": "UINT", "comment": "NASL源十六进制1234"},
+    {"name": "", "address": "D3361", "type": "UINT", "comment": "NASL控制字4"},
+    {"name": "", "address": "D3362", "type": "UINT", "comment": "NASR源十六进制1234"},
+    {"name": "", "address": "D3363", "type": "UINT", "comment": "NASR控制字4"},
+    {"name": "", "address": "D3364", "type": "UINT", "comment": "WSFT源十六进制ABCD"},
+    {"name": "", "address": "D3365", "type": "UINT", "comment": "WSFT起始字1111"},
+    {"name": "", "address": "D3366", "type": "UINT", "comment": "WSFT中间字2222"},
+    {"name": "", "address": "D3367", "type": "UINT", "comment": "WSFT结束字3333"},
+    {"name": "", "address": "D3368", "type": "UINT", "comment": "ASFT控制字4000"},
+    {"name": "", "address": "D3369", "type": "UINT", "comment": "ASFT起始字0"},
+    {"name": "", "address": "D3370", "type": "UINT", "comment": "ASFT中间字2222"},
+    {"name": "", "address": "D3371", "type": "UINT", "comment": "ASFT结束字0"}
+  ]
+}

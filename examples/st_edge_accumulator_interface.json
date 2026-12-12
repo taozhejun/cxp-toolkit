@@ -1,0 +1,18 @@
+{
+  "comment": "ST状态测试 D340步长 D341触发 D342复位 D350累计值 D351次数",
+  "source": "custom_edge_accumulator.st",
+  "inputs": [
+    {"name": "Input", "type": "UINT", "address": "D340", "comment": "每次触发的累加步长"},
+    {"name": "Input2", "type": "UINT", "address": "D341", "comment": "触发输入 仅0变1时累加"},
+    {"name": "Input3", "type": "UINT", "address": "D342", "comment": "复位输入 1时清零 复位优先"}
+  ],
+  "outputs": [
+    {"name": "Output", "type": "UINT", "address": "D350", "comment": "内部累计值"},
+    {"name": "Output2", "type": "UINT", "address": "D351", "comment": "有效触发次数"}
+  ],
+  "locals": [
+    {"name": "Previous", "type": "UINT", "comment": "上一次调用的触发状态"},
+    {"name": "Total", "type": "UINT", "comment": "跨扫描保存的累计值"},
+    {"name": "Counter", "type": "UINT", "comment": "跨扫描保存的触发次数"}
+  ]
+}

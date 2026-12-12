@@ -1,0 +1,20 @@
+{
+  "comment": "ST混合接口 5.00触发 D500步长 5.01复位 D510累计 205.00非零 D511次数",
+  "source": "custom_mixed_accumulator.st",
+  "storage_words": 16,
+  "inputs": [
+    {"name": "Input", "type": "BOOL", "address": "5.00", "comment": "BOOL触发 上升沿累加一次"},
+    {"name": "Input2", "type": "UINT", "address": "D500", "comment": "UINT步长 使用十进制"},
+    {"name": "Input3", "type": "BOOL", "address": "5.01", "comment": "BOOL复位 ON时清零 复位后需OFF"}
+  ],
+  "outputs": [
+    {"name": "Output", "type": "UINT", "address": "D510", "comment": "UINT累计值"},
+    {"name": "Output2", "type": "BOOL", "address": "205.00", "comment": "BOOL累计值大于零时ON"},
+    {"name": "Output3", "type": "UINT", "address": "D511", "comment": "UINT有效触发次数"}
+  ],
+  "locals": [
+    {"name": "Previous", "type": "BOOL", "comment": "BOOL上次触发状态"},
+    {"name": "Total", "type": "UINT", "comment": "UINT累计值状态"},
+    {"name": "Counter", "type": "UINT", "comment": "UINT次数状态"}
+  ]
+}

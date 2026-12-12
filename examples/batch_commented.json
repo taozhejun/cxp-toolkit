@@ -1,0 +1,305 @@
+{
+  "name": "BatchCommented",
+  "rungs": [
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "0.00"
+        },
+        {
+          "op": "AND",
+          "address": "0.01"
+        }
+      ],
+      "output": "100.00",
+      "comment": "串联：0.00和0.01同时接通，100.00接通"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "1.00"
+        },
+        {
+          "op": "OR",
+          "address": "1.01"
+        }
+      ],
+      "output": "101.00",
+      "comment": "并联：1.00或1.01接通，101.00接通"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "2.00"
+        },
+        {
+          "op": "ORNOT",
+          "address": "2.01"
+        }
+      ],
+      "output": "102.00",
+      "comment": "常闭并联：2.00接通或2.01断开，102.00接通"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "3.00"
+        },
+        {
+          "op": "OR",
+          "address": "3.01"
+        },
+        {
+          "op": "ANDNOT",
+          "address": "3.02"
+        }
+      ],
+      "output": "103.00",
+      "comment": "混合逻辑：(3.00或3.01)且非3.02，驱动103.00"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "4.00"
+        },
+        {
+          "op": "OR",
+          "address": "104.00"
+        },
+        {
+          "op": "ANDNOT",
+          "address": "4.01"
+        }
+      ],
+      "output": "104.00",
+      "comment": "自锁：4.00启动，104.00保持，4.01接通时停止"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "5.00"
+        }
+      ],
+      "set": "105.00",
+      "comment": "置位：5.00接通后105.00保持"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "5.01"
+        }
+      ],
+      "reset": "105.00",
+      "comment": "复位：5.01复位105.00；本梯级在置位之后，复位优先"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "6.00"
+        }
+      ],
+      "timer": {
+        "number": 0,
+        "bcd": "#0030"
+      },
+      "comment": "定时：6.00驱动T0000，BCD设定#0030，断开复位"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "T0000"
+        }
+      ],
+      "output": "106.00",
+      "comment": "定时完成：T0000接通时106.00接通"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "7.00"
+        }
+      ],
+      "pulse": "107.00",
+      "comment": "上升沿：7.00接通瞬间，107.00接通一个扫描周期"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "107.00"
+        }
+      ],
+      "move": {
+        "source": "&123",
+        "destination": "D700"
+      },
+      "comment": "上升沿记录：将十进制123写入D700"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "8.00"
+        }
+      ],
+      "falling_pulse": "108.00",
+      "comment": "下降沿：8.00断开瞬间，108.00接通一个扫描周期"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "108.00"
+        }
+      ],
+      "move": {
+        "source": "&456",
+        "destination": "D800"
+      },
+      "comment": "下降沿记录：将十进制456写入D800"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "9.00"
+        }
+      ],
+      "move": {
+        "source": "&50",
+        "destination": "D900"
+      },
+      "comment": "初始化：9.00接通时D900写入十进制50"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "9.00"
+        }
+      ],
+      "move": {
+        "source": "&20",
+        "destination": "D901"
+      },
+      "comment": "初始化：9.00接通时D901写入十进制20"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "9.01"
+        }
+      ],
+      "add": {
+        "left": "D900",
+        "right": "D901",
+        "destination": "D902"
+      },
+      "comment": "条件加法：9.01接通时D902=D900+D901，预期70"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "9.01"
+        }
+      ],
+      "subtract": {
+        "left": "D900",
+        "right": "D901",
+        "destination": "D903"
+      },
+      "comment": "条件减法：9.01接通时D903=D900-D901，预期30"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD>",
+          "left": "D1000",
+          "right": "D1001"
+        }
+      ],
+      "output": "110.00",
+      "comment": "大于比较：D1000>D1001时110.00接通"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD=",
+          "left": "D1000",
+          "right": "D1001"
+        }
+      ],
+      "output": "110.01",
+      "comment": "等于比较：D1000=D1001时110.01接通"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD<",
+          "left": "D1000",
+          "right": "D1001"
+        }
+      ],
+      "output": "110.02",
+      "comment": "小于比较：D1000<D1001时110.02接通"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "11.00"
+        }
+      ],
+      "pulse": "111.00",
+      "comment": "双边沿：11.00上升沿产生111.00脉冲"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "11.00"
+        }
+      ],
+      "falling_pulse": "111.01",
+      "comment": "双边沿：11.00下降沿产生111.01脉冲"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "111.00"
+        }
+      ],
+      "move": {
+        "source": "&111",
+        "destination": "D1100"
+      },
+      "comment": "上升沿记录：D1100写入十进制111"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "111.01"
+        }
+      ],
+      "move": {
+        "source": "&222",
+        "destination": "D1101"
+      },
+      "comment": "下降沿记录：D1101写入十进制222"
+    }
+  ]
+}

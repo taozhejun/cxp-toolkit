@@ -1,0 +1,218 @@
+{
+  "name": "InstructionLogicShiftBatch",
+  "rungs": [
+    {
+      "comment": "初始化 字逻辑源1 十六进制0F0F",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&3855", "destination": "D3300"}
+    },
+    {
+      "comment": "初始化 字逻辑源2 十六进制00FF",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&255", "destination": "D3301"}
+    },
+    {
+      "comment": "初始化 COM源 十六进制0F0F",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&3855", "destination": "D3303"}
+    },
+    {
+      "comment": "初始化 ASL源 十六进制8001",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&32769", "destination": "D3310"}
+    },
+    {
+      "comment": "初始化 ASR源 十六进制8001",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&32769", "destination": "D3311"}
+    },
+    {
+      "comment": "初始化 ROL源 十六进制8001",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&32769", "destination": "D3312"}
+    },
+    {
+      "comment": "初始化 ROR源 十六进制0001",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&1", "destination": "D3313"}
+    },
+    {
+      "comment": "初始化 RLNC源 十六进制8001",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&32769", "destination": "D3314"}
+    },
+    {
+      "comment": "初始化 RRNC源 十六进制0001",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&1", "destination": "D3315"}
+    },
+    {
+      "comment": "初始化 SLD源 十六进制1234",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&4660", "destination": "D3320"}
+    },
+    {
+      "comment": "初始化 SRD源 十六进制1234",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&4660", "destination": "D3321"}
+    },
+    {
+      "comment": "初始化 NSLL源低字十六进制1234",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&4660", "destination": "D3350"}
+    },
+    {
+      "comment": "初始化 NSLL源高字0",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&0", "destination": "D3351"}
+    },
+    {
+      "comment": "初始化 NSRL源低字十六进制1234",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&4660", "destination": "D3352"}
+    },
+    {
+      "comment": "初始化 NSRL源高字0",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&0", "destination": "D3353"}
+    },
+    {
+      "comment": "初始化 N位移位控制字 4位",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&4", "destination": "D3340"}
+    },
+    {
+      "comment": "初始化 ASLL源低字1",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&1", "destination": "D3330"}
+    },
+    {
+      "comment": "初始化 ASLL源高字十六进制8000",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&32768", "destination": "D3331"}
+    },
+    {
+      "comment": "初始化 ASRL源低字1",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&1", "destination": "D3332"}
+    },
+    {
+      "comment": "初始化 ASRL源高字十六进制8000",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&32768", "destination": "D3333"}
+    },
+    {
+      "comment": "22.00上升沿产生一个扫描周期的执行脉冲",
+      "contacts": [{"op": "LD", "address": "22.00"}],
+      "pulse": "30.00"
+    },
+    {
+      "comment": "ANDW 字与 0F0F与00FF得000F",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "logic": {"instruction": "ANDW", "source": "D3300", "second": "D3301", "destination": "D3302"}
+    },
+    {
+      "comment": "ORW 字或 0F0F或00FF得0FFF",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "logic": {"instruction": "ORW", "source": "D3300", "second": "D3301", "destination": "D3304"}
+    },
+    {
+      "comment": "XORW 字异或 0F0F异或00FF得0FF0",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "logic": {"instruction": "XORW", "source": "D3300", "second": "D3301", "destination": "D3305"}
+    },
+    {
+      "comment": "XNRW 字同或 结果F00F",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "logic": {"instruction": "XNRW", "source": "D3300", "second": "D3301", "destination": "D3306"}
+    },
+    {
+      "comment": "COM 字取反 0F0F得F0F0",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "logic": {"instruction": "COM", "source": "D3303"}
+    },
+    {
+      "comment": "ASL 单字左移1位 8001得0002",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "shift": {"instruction": "ASL", "source": "D3310"}
+    },
+    {
+      "comment": "ASR 单字右移1位补0 8001得4000",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "shift": {"instruction": "ASR", "source": "D3311"}
+    },
+    {
+      "comment": "ROL CY为0时循环左移 8001得0002",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "shift": {"instruction": "ROL", "source": "D3312", "carry_in": 0}
+    },
+    {
+      "comment": "ROR CY为1时循环右移 0001得8000",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "shift": {"instruction": "ROR", "source": "D3313", "carry_in": 1}
+    },
+    {
+      "comment": "RLNC 不带进位循环左移 8001得0003",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "shift": {"instruction": "RLNC", "source": "D3314"}
+    },
+    {
+      "comment": "RRNC 不带进位循环右移 0001得8000",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "shift": {"instruction": "RRNC", "source": "D3315"}
+    },
+    {
+      "comment": "SLD 单字范围左移1位数字 1234得2340",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "shift": {"instruction": "SLD", "source": "D3320", "end": "D3320"}
+    },
+    {
+      "comment": "SRD 单字范围右移1位数字 1234得0123",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "shift": {"instruction": "SRD", "source": "D3321", "end": "D3321"}
+    },
+    {
+      "comment": "NSLL 按控制字左移4位 00001234得00012340",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "shift": {"instruction": "NSLL", "source": "D3350", "control": "D3340"}
+    },
+    {
+      "comment": "NSRL 按控制字右移4位 00001234得00000123",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "shift": {"instruction": "NSRL", "source": "D3352", "control": "D3340"}
+    },
+    {
+      "comment": "ASLL 双字左移1位 80000001得00000002",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "shift": {"instruction": "ASLL", "source": "D3330"}
+    },
+    {
+      "comment": "ASRL 双字右移1位补0 80000001得40000000",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "shift": {"instruction": "ASRL", "source": "D3332"}
+    }
+  ],
+  "symbols": [
+    {"name": "", "address": "30.00", "type": "BOOL", "comment": "执行单脉冲"},
+    {"name": "", "address": "D3300", "type": "UINT", "comment": "字逻辑源1十六进制0F0F"},
+    {"name": "", "address": "D3301", "type": "UINT", "comment": "字逻辑源2十六进制00FF"},
+    {"name": "", "address": "D3302", "type": "UINT", "comment": "ANDW结果000F"},
+    {"name": "", "address": "D3303", "type": "UINT", "comment": "COM源十六进制0F0F"},
+    {"name": "", "address": "D3304", "type": "UINT", "comment": "ORW结果0FFF"},
+    {"name": "", "address": "D3305", "type": "UINT", "comment": "XORW结果0FF0"},
+    {"name": "", "address": "D3306", "type": "UINT", "comment": "XNRW结果F00F"},
+    {"name": "", "address": "D3310", "type": "UINT", "comment": "ASL源十六进制8001"},
+    {"name": "", "address": "D3311", "type": "UINT", "comment": "ASR源十六进制8001"},
+    {"name": "", "address": "D3312", "type": "UINT", "comment": "ROL源十六进制8001"},
+    {"name": "", "address": "D3313", "type": "UINT", "comment": "ROR源十六进制0001"},
+    {"name": "", "address": "D3314", "type": "UINT", "comment": "RLNC源十六进制8001"},
+    {"name": "", "address": "D3315", "type": "UINT", "comment": "RRNC源十六进制0001"},
+    {"name": "", "address": "D3320", "type": "UINT", "comment": "SLD源十六进制1234"},
+    {"name": "", "address": "D3321", "type": "UINT", "comment": "SRD源十六进制1234"},
+    {"name": "", "address": "D3330", "type": "UDINT", "comment": "ASLL源双字80000001"},
+    {"name": "", "address": "D3332", "type": "UDINT", "comment": "ASRL源双字80000001"},
+    {"name": "", "address": "D3340", "type": "UINT", "comment": "N位移位控制字4"},
+    {"name": "", "address": "D3350", "type": "UDINT", "comment": "NSLL源双字00001234"},
+    {"name": "", "address": "D3352", "type": "UDINT", "comment": "NSRL源双字00001234"}
+  ]
+}

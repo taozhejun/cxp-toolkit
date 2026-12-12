@@ -1,0 +1,14 @@
+{
+  "name": "RangeDemo",
+  "rungs": [
+    {"comment":"下限判断：D100小于十进制10时100.00接通", "contacts":[{"op":"LD<","left":"D100","right":"&10"}], "output":"100.00"},
+    {"comment":"区间判断：D100大于等于10且小于等于20时100.01接通 包含边界", "contacts":[{"op":"LD>=","left":"D100","right":"&10"},{"op":"AND<=","left":"D100","right":"&20"}], "output":"100.01"},
+    {"comment":"上限判断：D100大于十进制20时100.02接通", "contacts":[{"op":"LD>","left":"D100","right":"&20"}], "output":"100.02"}
+  ],
+  "symbols":[
+    {"name":"","address":"D100","type":"UINT","comment":"待比较数值 手动输入十进制测试值"},
+    {"name":"","address":"100.00","type":"BOOL","comment":"低于10"},
+    {"name":"","address":"100.01","type":"BOOL","comment":"10至20区间内 含边界"},
+    {"name":"","address":"100.02","type":"BOOL","comment":"高于20"}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name":"DelayedAlarmDemo",
+  "rungs":[
+    {"comment":"高限延时：D100大于等于20时启动T0000 低于20则定时复位", "contacts":[{"op":"LD>=","left":"D100","right":"&20"}], "timer":{"number":0,"bcd":"#0030"}},
+    {"comment":"延时报警：T0000完成时置位100.00", "contacts":[{"op":"LD","address":"T0000"}], "set":"100.00"},
+    {"comment":"低限解除：D100小于等于10时复位100.00 中间区间保持", "contacts":[{"op":"LD<=","left":"D100","right":"&10"}], "reset":"100.00"},
+    {"comment":"报警指示：100.01跟随报警保持位", "input":"100.00", "output":"100.01"},
+    {"comment":"报警发生沿：报警由断开变接通时产生一个扫描周期脉冲", "contacts":[{"op":"LD","address":"100.00"}], "pulse":"100.02"},
+    {"comment":"报警解除沿：报警由接通变断开时产生一个扫描周期脉冲", "contacts":[{"op":"LD","address":"100.00"}], "falling_pulse":"100.03"},
+    {"comment":"发生记录：每次报警发生时D110写入十进制1 可手动清零验证不重复写入", "contacts":[{"op":"LD","address":"100.02"}], "move":{"source":"&1","destination":"D110"}},
+    {"comment":"解除记录：每次报警解除时D111写入十进制2 可手动清零验证不重复写入", "contacts":[{"op":"LD","address":"100.03"}], "move":{"source":"&2","destination":"D111"}}
+  ],
+  "symbols":[
+    {"name":"","address":"D100","type":"UINT","comment":"测量值 手动输入十进制值 上限20 下限10"},
+    {"name":"","address":"T0000","type":"BOOL","comment":"高限持续定时完成 BCD设定0030"},
+    {"name":"","address":"100.00","type":"BOOL","comment":"延时回差报警保持位"},
+    {"name":"","address":"100.01","type":"BOOL","comment":"报警指示输出"},
+    {"name":"","address":"100.02","type":"BOOL","comment":"报警发生单扫描脉冲"},
+    {"name":"","address":"100.03","type":"BOOL","comment":"报警解除单扫描脉冲"},
+    {"name":"","address":"D110","type":"WORD","comment":"报警发生记录值1"},
+    {"name":"","address":"D111","type":"WORD","comment":"报警解除记录值2"}
+  ]
+}

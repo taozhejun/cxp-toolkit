@@ -1,0 +1,49 @@
+{
+  "name": "InterruptTaskDemo",
+  "rungs": [
+    {
+      "comment": "22.01上升沿产生初始化脉冲",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "pulse": "30.00"
+    },
+    {
+      "comment": "初始化 中断计数0",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "move": {"source": "&0", "destination": "D300"}
+    },
+    {
+      "comment": "设置定时中断间隔值10",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "msks": {"n1": 4, "data": "#0010"}
+    },
+    {
+      "comment": "启动定时中断0",
+      "contacts": [{"op": "LD", "address": "30.00"}],
+      "msks": {"n1": 5, "data": "#0001"}
+    },
+    {
+      "comment": "22.02接通时停止定时中断",
+      "contacts": [{"op": "LD", "address": "22.02"}],
+      "msks": {"n1": 5, "data": "#0000"}
+    }
+  ],
+  "interrupts": [
+    {
+      "task": 2,
+      "name": "IntTask",
+      "comment": "定时中断0任务",
+      "rungs": [
+        {
+          "comment": "中断任务内 计数加1",
+          "contacts": [{"op": "LD", "address": "P_On"}],
+          "increment": "D300"
+        }
+      ]
+    }
+  ],
+  "symbols": [
+    {"name": "", "address": "30.00", "type": "BOOL", "comment": "中断初始化脉冲"},
+    {"name": "", "address": "22.02", "type": "BOOL", "comment": "停止定时中断"},
+    {"name": "", "address": "D300", "type": "UINT", "comment": "中断执行次数"}
+  ]
+}

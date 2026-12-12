@@ -1,0 +1,68 @@
+{
+  "name": "DifferentiatedDemo",
+  "rungs": [
+    {
+      "comment": "初始化 MOV目标0",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&0", "destination": "D400"}
+    },
+    {
+      "comment": "初始化 递增计数0",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&0", "destination": "D401"}
+    },
+    {
+      "comment": "初始化 移位源1",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&1", "destination": "D402"}
+    },
+    {
+      "comment": "初始化 取反源十六进制0F0F",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&3855", "destination": "D403"}
+    },
+    {
+      "comment": "初始化 加法源5",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&5", "destination": "D404"}
+    },
+    {
+      "comment": "@MOV 上升沿写123一次",
+      "contacts": [{"op": "LD", "address": "22.00"}],
+      "differentiated": true,
+      "move": {"source": "&123", "destination": "D400"}
+    },
+    {
+      "comment": "@++ 上升沿递增一次",
+      "contacts": [{"op": "LD", "address": "22.00"}],
+      "differentiated": true,
+      "increment": "D401"
+    },
+    {
+      "comment": "@ASL 上升沿左移一次",
+      "contacts": [{"op": "LD", "address": "22.00"}],
+      "differentiated": true,
+      "shift": {"instruction": "ASL", "source": "D402"}
+    },
+    {
+      "comment": "@COM 上升沿取反一次",
+      "contacts": [{"op": "LD", "address": "22.00"}],
+      "differentiated": true,
+      "logic": {"instruction": "COM", "source": "D403"}
+    },
+    {
+      "comment": "@+ 上升沿加法一次",
+      "contacts": [{"op": "LD", "address": "22.00"}],
+      "differentiated": true,
+      "arithmetic": {"instruction": "+", "left": "D404", "right": "&7", "destination": "D405"}
+    }
+  ],
+  "symbols": [
+    {"name": "", "address": "D400", "type": "UINT", "comment": "微分MOV目标123"},
+    {"name": "", "address": "D401", "type": "UINT", "comment": "微分递增计数"},
+    {"name": "", "address": "D402", "type": "UINT", "comment": "微分移位值"},
+    {"name": "", "address": "D403", "type": "UINT", "comment": "微分取反值"},
+    {"name": "", "address": "D404", "type": "INT", "comment": "加法源5"},
+    {"name": "", "address": "D405", "type": "INT", "comment": "微分加法结果12"}
+  ]
+}

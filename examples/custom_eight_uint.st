@@ -1,0 +1,9 @@
+(* 八路倒序映射，检查全部输入和输出的参数顺序 *)
+Output := Input8;
+Output2 := Input7;
+Output3 := Input6;
+Output4 := Input5;
+Output5 := Input4;
+Output6 := Input3;
+Output7 := Input2;
+Output8 := Input;

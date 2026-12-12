@@ -1,0 +1,2525 @@
+{
+ "table": [
+  {
+   "enum": "PLC_ABS",
+   "code": 0,
+   "name": "ABS",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ACOS",
+   "code": 1,
+   "name": "ACOS",
+   "operands": 2,
+   "validate_ok": "0 0",
+   "validate_err": "Parameter error",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ADD",
+   "code": 2,
+   "name": "ADD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ALOG",
+   "code": 3,
+   "name": "ALOG",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_AND",
+   "code": 4,
+   "name": "AND",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ASIN",
+   "code": 5,
+   "name": "ASIN",
+   "operands": 2,
+   "validate_ok": "0 0",
+   "validate_err": "Parameter error",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ASSIGN",
+   "code": 6,
+   "name": "ASSIGN",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ASSIGN_NUM_TO_DINT",
+   "code": 7,
+   "name": "ASSIGN_NUM_TO_DINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ASSIGN_NUM_TO_INT",
+   "code": 8,
+   "name": "ASSIGN_NUM_TO_INT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ASSIGN_NUM_TO_LINT",
+   "code": 9,
+   "name": "ASSIGN_NUM_TO_LINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ASSIGN_TO_DINT",
+   "code": 10,
+   "name": "ASSIGN_TO_DINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ASSIGN_TO_LINT",
+   "code": 11,
+   "name": "ASSIGN_TO_LINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ATAN",
+   "code": 12,
+   "name": "ATAN",
+   "operands": 2,
+   "validate_ok": "0 0",
+   "validate_err": "Parameter error",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_BOOL_TO_DINT",
+   "code": 13,
+   "name": "BOOL_TO_DINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_BOOL_TO_DWORD",
+   "code": 14,
+   "name": "BOOL_TO_DWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_BOOL_TO_INT",
+   "code": 15,
+   "name": "BOOL_TO_INT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_BOOL_TO_LINT",
+   "code": 16,
+   "name": "BOOL_TO_LINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_BOOL_TO_LREAL",
+   "code": 17,
+   "name": "BOOL_TO_LREAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_BOOL_TO_LWORD",
+   "code": 18,
+   "name": "BOOL_TO_LWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_BOOL_TO_REAL",
+   "code": 19,
+   "name": "BOOL_TO_REAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_BOOL_TO_UDINT",
+   "code": 20,
+   "name": "BOOL_TO_UDINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_BOOL_TO_UINT",
+   "code": 21,
+   "name": "BOOL_TO_UINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_BOOL_TO_ULINT",
+   "code": 22,
+   "name": "BOOL_TO_ULINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_BOOL_TO_WORD",
+   "code": 23,
+   "name": "BOOL_TO_WORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_CONCAT",
+   "code": 24,
+   "name": "CONCAT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_CONDITIONAL_JUMP",
+   "code": 25,
+   "name": "CONDITIONAL_JUMP",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_CONDITIONAL_JUMP_END",
+   "code": 26,
+   "name": "CONDITIONAL_JUMP_END",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_CONDITIONAL_JUMP_NOT",
+   "code": 27,
+   "name": "CONDITIONAL_JUMP_NOT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_CONDITIONAL_JUMP_NOT_END",
+   "code": 28,
+   "name": "CONDITIONAL_JUMP_NOT_END",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_COS",
+   "code": 29,
+   "name": "COS",
+   "operands": 2,
+   "validate_ok": "0 0",
+   "validate_err": "Parameter error",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DEC",
+   "code": 30,
+   "name": "DEC",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DEG",
+   "code": 31,
+   "name": "DEG",
+   "operands": 2,
+   "validate_ok": "0 0",
+   "validate_err": "Parameter error",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DELETE",
+   "code": 32,
+   "name": "DELETE",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DINT_TO_BCD_DWORD",
+   "code": 33,
+   "name": "DINT_TO_BCD_DWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DINT_TO_BCD_WORD",
+   "code": 34,
+   "name": "DINT_TO_BCD_WORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DINT_TO_BOOL",
+   "code": 35,
+   "name": "DINT_TO_BOOL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DINT_TO_DWORD",
+   "code": 36,
+   "name": "DINT_TO_DWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DINT_TO_INT",
+   "code": 37,
+   "name": "DINT_TO_INT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DINT_TO_LINT",
+   "code": 38,
+   "name": "DINT_TO_LINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DINT_TO_LREAL",
+   "code": 39,
+   "name": "DINT_TO_LREAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DINT_TO_LWORD",
+   "code": 40,
+   "name": "DINT_TO_LWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DINT_TO_REAL",
+   "code": 41,
+   "name": "DINT_TO_REAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DINT_TO_STRING",
+   "code": 42,
+   "name": "DINT_TO_STRING",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DINT_TO_UDINT",
+   "code": 43,
+   "name": "DINT_TO_UDINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DINT_TO_UINT",
+   "code": 44,
+   "name": "DINT_TO_UINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DINT_TO_ULINT",
+   "code": 45,
+   "name": "DINT_TO_ULINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DINT_TO_WORD",
+   "code": 46,
+   "name": "DINT_TO_WORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DIV",
+   "code": 47,
+   "name": "DIV",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DSHL",
+   "code": 48,
+   "name": "DSHL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DWORD_BCD_TO_DINT",
+   "code": 49,
+   "name": "DWORD_BCD_TO_DINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DWORD_BCD_TO_INT",
+   "code": 50,
+   "name": "DWORD_BCD_TO_INT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DWORD_BCD_TO_UDINT",
+   "code": 51,
+   "name": "DWORD_BCD_TO_UDINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DWORD_BCD_TO_UINT",
+   "code": 52,
+   "name": "DWORD_BCD_TO_UINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DWORD_BCD_TO_ULINT",
+   "code": 53,
+   "name": "DWORD_BCD_TO_ULINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DWORD_TO_BOOL",
+   "code": 54,
+   "name": "DWORD_TO_BOOL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DWORD_TO_DINT",
+   "code": 55,
+   "name": "DWORD_TO_DINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DWORD_TO_INT",
+   "code": 56,
+   "name": "DWORD_TO_INT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DWORD_TO_LINT",
+   "code": 57,
+   "name": "DWORD_TO_LINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DWORD_TO_LREAL",
+   "code": 58,
+   "name": "DWORD_TO_LREAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DWORD_TO_LWORD",
+   "code": 59,
+   "name": "DWORD_TO_LWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DWORD_TO_REAL",
+   "code": 60,
+   "name": "DWORD_TO_REAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DWORD_TO_STRING",
+   "code": 61,
+   "name": "DWORD_TO_STRING",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DWORD_TO_UDINT",
+   "code": 62,
+   "name": "DWORD_TO_UDINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DWORD_TO_UINT",
+   "code": 63,
+   "name": "DWORD_TO_UINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DWORD_TO_ULINT",
+   "code": 64,
+   "name": "DWORD_TO_ULINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_DWORD_TO_WORD",
+   "code": 65,
+   "name": "DWORD_TO_WORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ELSE",
+   "code": 66,
+   "name": "ELSE",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ELSEIF",
+   "code": 67,
+   "name": "ELSEIF",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ENDIF",
+   "code": 68,
+   "name": "ENDIF",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_EQ",
+   "code": 69,
+   "name": "EQ",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_EQ1",
+   "code": 70,
+   "name": "EQ1",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_EXP",
+   "code": 71,
+   "name": "EXP",
+   "operands": 2,
+   "validate_ok": "0 0",
+   "validate_err": "Parameter error",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_EXPT",
+   "code": 72,
+   "name": "EXPT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_FIND",
+   "code": 73,
+   "name": "FIND",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_FORMAT_STRING",
+   "code": 74,
+   "name": "FORMAT_STRING",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_GE",
+   "code": 75,
+   "name": "GE",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_GT",
+   "code": 76,
+   "name": "GT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_IF",
+   "code": 77,
+   "name": "IF",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_IF_ELSE",
+   "code": 78,
+   "name": "IF_ELSE",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_IF_ELSEIF",
+   "code": 79,
+   "name": "IF_ELSEIF",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_INSERT",
+   "code": 80,
+   "name": "INSERT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_INT_TO_BCD_DWORD",
+   "code": 81,
+   "name": "INT_TO_BCD_DWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_INT_TO_BCD_WORD",
+   "code": 82,
+   "name": "INT_TO_BCD_WORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_INT_TO_BOOL",
+   "code": 83,
+   "name": "INT_TO_BOOL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_INT_TO_DINT",
+   "code": 84,
+   "name": "INT_TO_DINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_INT_TO_DWORD",
+   "code": 85,
+   "name": "INT_TO_DWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_INT_TO_LINT",
+   "code": 86,
+   "name": "INT_TO_LINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_INT_TO_LREAL",
+   "code": 87,
+   "name": "INT_TO_LREAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_INT_TO_LWORD",
+   "code": 88,
+   "name": "INT_TO_LWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_INT_TO_REAL",
+   "code": 89,
+   "name": "INT_TO_REAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_INT_TO_STRING",
+   "code": 90,
+   "name": "INT_TO_STRING",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_INT_TO_UDINT",
+   "code": 91,
+   "name": "INT_TO_UDINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_INT_TO_UINT",
+   "code": 92,
+   "name": "INT_TO_UINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_INT_TO_ULINT",
+   "code": 93,
+   "name": "INT_TO_ULINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_INT_TO_WORD",
+   "code": 94,
+   "name": "INT_TO_WORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_JUMP",
+   "code": 95,
+   "name": "JUMP",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_JUMPEND",
+   "code": 96,
+   "name": "JUMPEND",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LE",
+   "code": 97,
+   "name": "LE",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LEFT",
+   "code": 98,
+   "name": "LEFT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LEN",
+   "code": 99,
+   "name": "LEN",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LIMIT",
+   "code": 100,
+   "name": "LIMIT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LINT_TO_BOOL",
+   "code": 101,
+   "name": "LINT_TO_BOOL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LINT_TO_DINT",
+   "code": 102,
+   "name": "LINT_TO_DINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LINT_TO_DWORD",
+   "code": 103,
+   "name": "LINT_TO_DWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LINT_TO_INT",
+   "code": 104,
+   "name": "LINT_TO_INT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LINT_TO_LREAL",
+   "code": 105,
+   "name": "LINT_TO_LREAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LINT_TO_LWORD",
+   "code": 106,
+   "name": "LINT_TO_LWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LINT_TO_REAL",
+   "code": 107,
+   "name": "LINT_TO_REAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LINT_TO_STRING",
+   "code": 108,
+   "name": "LINT_TO_STRING",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LINT_TO_UDINT",
+   "code": 109,
+   "name": "LINT_TO_UDINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LINT_TO_UINT",
+   "code": 110,
+   "name": "LINT_TO_UINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LINT_TO_ULINT",
+   "code": 111,
+   "name": "LINT_TO_ULINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LINT_TO_WORD",
+   "code": 112,
+   "name": "LINT_TO_WORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LN",
+   "code": 113,
+   "name": "LN",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LOG",
+   "code": 114,
+   "name": "LOG",
+   "operands": 2,
+   "validate_ok": "0 0",
+   "validate_err": "Parameter error",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LOGICAL_AND",
+   "code": 115,
+   "name": "LOGICAL_AND",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LOGICAL_NOT",
+   "code": 116,
+   "name": "LOGICAL_NOT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LOGICAL_OR",
+   "code": 117,
+   "name": "LOGICAL_OR",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LREAL_TO_BOOL",
+   "code": 118,
+   "name": "LREAL_TO_BOOL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LREAL_TO_DINT",
+   "code": 119,
+   "name": "LREAL_TO_DINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LREAL_TO_INT",
+   "code": 120,
+   "name": "LREAL_TO_INT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LREAL_TO_LINT",
+   "code": 121,
+   "name": "LREAL_TO_LINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LREAL_TO_REAL",
+   "code": 122,
+   "name": "LREAL_TO_REAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LREAL_TO_UDINT",
+   "code": 123,
+   "name": "LREAL_TO_UDINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LREAL_TO_UINT",
+   "code": 124,
+   "name": "LREAL_TO_UINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LREAL_TO_ULINT",
+   "code": 125,
+   "name": "LREAL_TO_ULINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LT",
+   "code": 126,
+   "name": "LT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LWORD_BCD_TO_UDINT",
+   "code": 127,
+   "name": "LWORD_BCD_TO_UDINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LWORD_BCD_TO_UINT",
+   "code": 128,
+   "name": "LWORD_BCD_TO_UINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LWORD_BCD_TO_ULINT",
+   "code": 129,
+   "name": "LWORD_BCD_TO_ULINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LWORD_TO_BOOL",
+   "code": 130,
+   "name": "LWORD_TO_BOOL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LWORD_TO_DINT",
+   "code": 131,
+   "name": "LWORD_TO_DINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LWORD_TO_DWORD",
+   "code": 132,
+   "name": "LWORD_TO_DWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LWORD_TO_INT",
+   "code": 133,
+   "name": "LWORD_TO_INT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LWORD_TO_LINT",
+   "code": 134,
+   "name": "LWORD_TO_LINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LWORD_TO_LREAL",
+   "code": 135,
+   "name": "LWORD_TO_LREAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LWORD_TO_REAL",
+   "code": 136,
+   "name": "LWORD_TO_REAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LWORD_TO_STRING",
+   "code": 137,
+   "name": "LWORD_TO_STRING",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LWORD_TO_UDINT",
+   "code": 138,
+   "name": "LWORD_TO_UDINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LWORD_TO_UINT",
+   "code": 139,
+   "name": "LWORD_TO_UINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LWORD_TO_ULINT",
+   "code": 140,
+   "name": "LWORD_TO_ULINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_LWORD_TO_WORD",
+   "code": 141,
+   "name": "LWORD_TO_WORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_MAX",
+   "code": 142,
+   "name": "MAX",
+   "operands": 3,
+   "validate_ok": "0 0 0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_MID",
+   "code": 143,
+   "name": "MID",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_MIN",
+   "code": 144,
+   "name": "MIN",
+   "operands": 3,
+   "validate_ok": "0 0 0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_MOD",
+   "code": 145,
+   "name": "MOD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_MOV",
+   "code": 146,
+   "name": "MOV",
+   "operands": 2,
+   "validate_ok": "0 0",
+   "validate_err": "Parameter error",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_MOV1",
+   "code": 147,
+   "name": "MOV1",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_MOVE",
+   "code": 148,
+   "name": "MOVE",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_MUL",
+   "code": 149,
+   "name": "MUL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_MUX",
+   "code": 150,
+   "name": "MUX",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_NE",
+   "code": 151,
+   "name": "NE",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_NEG",
+   "code": 152,
+   "name": "NEG",
+   "operands": 2,
+   "validate_ok": "0 0",
+   "validate_err": "Parameter error",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_NEG_NUM",
+   "code": 153,
+   "name": "NEG_NUM",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_NOT",
+   "code": 154,
+   "name": "NOT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_CMND",
+   "code": 155,
+   "name": "OM_CMND",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_CNTRX",
+   "code": 156,
+   "name": "CNTRX",
+   "operands": 2,
+   "validate_ok": "0 0",
+   "validate_err": "Parameter error",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_CNTX",
+   "code": 157,
+   "name": "CNTX",
+   "operands": 2,
+   "validate_ok": "0 0",
+   "validate_err": "Parameter error",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_IORD",
+   "code": 158,
+   "name": "OM_IORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_IOWR",
+   "code": 159,
+   "name": "OM_IOWR",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_PMCR",
+   "code": 160,
+   "name": "PMCR",
+   "operands": 4,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_RECV",
+   "code": 161,
+   "name": "OM_RECV",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_RXD",
+   "code": 162,
+   "name": "OM_RXD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_RXD_CPU",
+   "code": 163,
+   "name": "RXD_CPU",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_RXD_SCB",
+   "code": 164,
+   "name": "OM_RXD_SCB",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_RXD_SCU",
+   "code": 165,
+   "name": "OM_RXD_SCU",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_SEND",
+   "code": 166,
+   "name": "SEND",
+   "operands": 3,
+   "validate_ok": "0 0 0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_TIMHX",
+   "code": 167,
+   "name": "OM_TIMHX",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_TIMUX",
+   "code": 168,
+   "name": "TIMUX",
+   "operands": 2,
+   "validate_ok": "0 0",
+   "validate_err": "Parameter error",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_TIMX",
+   "code": 169,
+   "name": "TIMX",
+   "operands": 2,
+   "validate_ok": "0 0",
+   "validate_err": "Parameter error",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_TMHHX",
+   "code": 170,
+   "name": "OM_TMHHX",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_TMUHX",
+   "code": 171,
+   "name": "OM_TMUHX",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_TRSET",
+   "code": 172,
+   "name": "OM_TRSET",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_TTIMX",
+   "code": 173,
+   "name": "TTIMX",
+   "operands": 2,
+   "validate_ok": "0 0",
+   "validate_err": "Parameter error",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_TWRIT_DOLLAR",
+   "code": 174,
+   "name": "TWRIT_DOLLAR",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_TXD",
+   "code": 175,
+   "name": "TXD",
+   "operands": 3,
+   "validate_ok": "0 0 0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_TXD_CPU",
+   "code": 176,
+   "name": "TXD_CPU",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_TXD_SCB",
+   "code": 177,
+   "name": "OM_TXD_SCB",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OM_TXD_SCU",
+   "code": 178,
+   "name": "OM_TXD_SCU",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_OR",
+   "code": 179,
+   "name": "OR",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_RAD",
+   "code": 180,
+   "name": "RAD",
+   "operands": 2,
+   "validate_ok": "0 0",
+   "validate_err": "Parameter error",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_REAL_TO_BOOL",
+   "code": 181,
+   "name": "REAL_TO_BOOL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_REAL_TO_DINT",
+   "code": 182,
+   "name": "REAL_TO_DINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_REAL_TO_INT",
+   "code": 183,
+   "name": "REAL_TO_INT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_REAL_TO_LINT",
+   "code": 184,
+   "name": "REAL_TO_LINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_REAL_TO_LREAL",
+   "code": 185,
+   "name": "REAL_TO_LREAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_REAL_TO_UDINT",
+   "code": 186,
+   "name": "REAL_TO_UDINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_REAL_TO_UINT",
+   "code": 187,
+   "name": "REAL_TO_UINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_REAL_TO_ULINT",
+   "code": 188,
+   "name": "REAL_TO_ULINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_REPLACE",
+   "code": 189,
+   "name": "REPLACE",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_RIGHT",
+   "code": 190,
+   "name": "RIGHT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ROL",
+   "code": 191,
+   "name": "ROL",
+   "operands": 1,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ROR",
+   "code": 192,
+   "name": "ROR",
+   "operands": 1,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_SEL",
+   "code": 193,
+   "name": "SEL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_SHL",
+   "code": 194,
+   "name": "SHL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_SHR",
+   "code": 195,
+   "name": "SHR",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_SIN",
+   "code": 196,
+   "name": "SIN",
+   "operands": 2,
+   "validate_ok": "0 0",
+   "validate_err": "Parameter error",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_SQRT",
+   "code": 197,
+   "name": "SQRT",
+   "operands": 2,
+   "validate_ok": "0 0",
+   "validate_err": "Parameter error",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_STRING_TO_BCD_DWORD",
+   "code": 198,
+   "name": "STRING_TO_BCD_DWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_STRING_TO_BCD_LWORD",
+   "code": 199,
+   "name": "STRING_TO_BCD_LWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_STRING_TO_BCD_WORD",
+   "code": 200,
+   "name": "STRING_TO_BCD_WORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_STRING_TO_DINT",
+   "code": 201,
+   "name": "STRING_TO_DINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_STRING_TO_DWORD",
+   "code": 202,
+   "name": "STRING_TO_DWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_STRING_TO_INT",
+   "code": 203,
+   "name": "STRING_TO_INT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_STRING_TO_LINT",
+   "code": 204,
+   "name": "STRING_TO_LINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_STRING_TO_LREAL",
+   "code": 205,
+   "name": "STRING_TO_LREAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_STRING_TO_LWORD",
+   "code": 206,
+   "name": "STRING_TO_LWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_STRING_TO_REAL",
+   "code": 207,
+   "name": "STRING_TO_REAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_STRING_TO_UDINT",
+   "code": 208,
+   "name": "STRING_TO_UDINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_STRING_TO_UINT",
+   "code": 209,
+   "name": "STRING_TO_UINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_STRING_TO_ULINT",
+   "code": 210,
+   "name": "STRING_TO_ULINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_STRING_TO_WORD",
+   "code": 211,
+   "name": "STRING_TO_WORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_SUB",
+   "code": 212,
+   "name": "SUB",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_TAN",
+   "code": 213,
+   "name": "TAN",
+   "operands": 2,
+   "validate_ok": "0 0",
+   "validate_err": "Parameter error",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_TRUNC",
+   "code": 214,
+   "name": "TRUNC",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_TRUNC1",
+   "code": 215,
+   "name": "TRUNC1",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UDINT_TO_BCD_DWORD",
+   "code": 216,
+   "name": "UDINT_TO_BCD_DWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UDINT_TO_BCD_LWORD",
+   "code": 217,
+   "name": "UDINT_TO_BCD_LWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UDINT_TO_BCD_WORD",
+   "code": 218,
+   "name": "UDINT_TO_BCD_WORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UDINT_TO_BOOL",
+   "code": 219,
+   "name": "UDINT_TO_BOOL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UDINT_TO_DINT",
+   "code": 220,
+   "name": "UDINT_TO_DINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UDINT_TO_DWORD",
+   "code": 221,
+   "name": "UDINT_TO_DWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UDINT_TO_INT",
+   "code": 222,
+   "name": "UDINT_TO_INT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UDINT_TO_LINT",
+   "code": 223,
+   "name": "UDINT_TO_LINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UDINT_TO_LREAL",
+   "code": 224,
+   "name": "UDINT_TO_LREAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UDINT_TO_LWORD",
+   "code": 225,
+   "name": "UDINT_TO_LWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UDINT_TO_REAL",
+   "code": 226,
+   "name": "UDINT_TO_REAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UDINT_TO_STRING",
+   "code": 227,
+   "name": "UDINT_TO_STRING",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UDINT_TO_UINT",
+   "code": 228,
+   "name": "UDINT_TO_UINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UDINT_TO_ULINT",
+   "code": 229,
+   "name": "UDINT_TO_ULINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UDINT_TO_WORD",
+   "code": 230,
+   "name": "UDINT_TO_WORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UINT_TO_BCD_DWORD",
+   "code": 231,
+   "name": "UINT_TO_BCD_DWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UINT_TO_BCD_LWORD",
+   "code": 232,
+   "name": "UINT_TO_BCD_LWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UINT_TO_BCD_WORD",
+   "code": 233,
+   "name": "UINT_TO_BCD_WORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UINT_TO_BOOL",
+   "code": 234,
+   "name": "UINT_TO_BOOL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UINT_TO_DINT",
+   "code": 235,
+   "name": "UINT_TO_DINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UINT_TO_DWORD",
+   "code": 236,
+   "name": "UINT_TO_DWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UINT_TO_INT",
+   "code": 237,
+   "name": "UINT_TO_INT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UINT_TO_LINT",
+   "code": 238,
+   "name": "UINT_TO_LINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UINT_TO_LREAL",
+   "code": 239,
+   "name": "UINT_TO_LREAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UINT_TO_LWORD",
+   "code": 240,
+   "name": "UINT_TO_LWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UINT_TO_REAL",
+   "code": 241,
+   "name": "UINT_TO_REAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UINT_TO_STRING",
+   "code": 242,
+   "name": "UINT_TO_STRING",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UINT_TO_UDINT",
+   "code": 243,
+   "name": "UINT_TO_UDINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UINT_TO_ULINT",
+   "code": 244,
+   "name": "UINT_TO_ULINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_UINT_TO_WORD",
+   "code": 245,
+   "name": "UINT_TO_WORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ULINT_TO_BCD_DWORD",
+   "code": 246,
+   "name": "ULINT_TO_BCD_DWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ULINT_TO_BCD_LWORD",
+   "code": 247,
+   "name": "ULINT_TO_BCD_LWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ULINT_TO_BCD_WORD",
+   "code": 248,
+   "name": "ULINT_TO_BCD_WORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ULINT_TO_BOOL",
+   "code": 249,
+   "name": "ULINT_TO_BOOL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ULINT_TO_DINT",
+   "code": 250,
+   "name": "ULINT_TO_DINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ULINT_TO_DWORD",
+   "code": 251,
+   "name": "ULINT_TO_DWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ULINT_TO_INT",
+   "code": 252,
+   "name": "ULINT_TO_INT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ULINT_TO_LINT",
+   "code": 253,
+   "name": "ULINT_TO_LINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ULINT_TO_LREAL",
+   "code": 254,
+   "name": "ULINT_TO_LREAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ULINT_TO_LWORD",
+   "code": 255,
+   "name": "ULINT_TO_LWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ULINT_TO_REAL",
+   "code": 256,
+   "name": "ULINT_TO_REAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ULINT_TO_STRING",
+   "code": 257,
+   "name": "ULINT_TO_STRING",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ULINT_TO_UDINT",
+   "code": 258,
+   "name": "ULINT_TO_UDINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ULINT_TO_UINT",
+   "code": 259,
+   "name": "ULINT_TO_UINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_ULINT_TO_WORD",
+   "code": 260,
+   "name": "ULINT_TO_WORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_WORD_BCD_TO_DINT",
+   "code": 261,
+   "name": "WORD_BCD_TO_DINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_WORD_BCD_TO_INT",
+   "code": 262,
+   "name": "WORD_BCD_TO_INT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_WORD_BCD_TO_UDINT",
+   "code": 263,
+   "name": "WORD_BCD_TO_UDINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_WORD_BCD_TO_UINT",
+   "code": 264,
+   "name": "WORD_BCD_TO_UINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_WORD_BCD_TO_ULINT",
+   "code": 265,
+   "name": "WORD_BCD_TO_ULINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_WORD_TO_BOOL",
+   "code": 266,
+   "name": "WORD_TO_BOOL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_WORD_TO_DINT",
+   "code": 267,
+   "name": "WORD_TO_DINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_WORD_TO_DWORD",
+   "code": 268,
+   "name": "WORD_TO_DWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_WORD_TO_INT",
+   "code": 269,
+   "name": "WORD_TO_INT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_WORD_TO_LINT",
+   "code": 270,
+   "name": "WORD_TO_LINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_WORD_TO_LREAL",
+   "code": 271,
+   "name": "WORD_TO_LREAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_WORD_TO_LWORD",
+   "code": 272,
+   "name": "WORD_TO_LWORD",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_WORD_TO_REAL",
+   "code": 273,
+   "name": "WORD_TO_REAL",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_WORD_TO_STRING",
+   "code": 274,
+   "name": "WORD_TO_STRING",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_WORD_TO_UDINT",
+   "code": 275,
+   "name": "WORD_TO_UDINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_WORD_TO_UINT",
+   "code": 276,
+   "name": "WORD_TO_UINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_WORD_TO_ULINT",
+   "code": 277,
+   "name": "WORD_TO_ULINT",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_XOR",
+   "code": 278,
+   "name": "XOR",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  },
+  {
+   "enum": "PLC_MAX_INSTRUCTIONS",
+   "code": 279,
+   "name": "MAX_INSTRUCTIONS",
+   "operands": 0,
+   "validate_ok": "0",
+   "validate_err": "Number of operands not equal to the number of datatypes",
+   "mnemonic": ""
+  }
+ ],
+ "unknown": []
+}

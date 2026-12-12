@@ -1,0 +1,44 @@
+{
+  "definition": "EdgeAccumulator",
+  "comment": "双实例边沿累加器 独立状态与参数绑定",
+  "source": "custom_edge_accumulator.st",
+  "storage_words": 9,
+  "inputs": [
+    {"name": "Input", "type": "UINT", "address": "D340", "comment": "每次触发的累加步长"},
+    {"name": "Input2", "type": "UINT", "address": "D341", "comment": "触发输入 仅0变1时累加"},
+    {"name": "Input3", "type": "UINT", "address": "D342", "comment": "复位输入 1时清零 复位优先"}
+  ],
+  "outputs": [
+    {"name": "Output", "type": "UINT", "address": "D350", "comment": "内部累计值"},
+    {"name": "Output2", "type": "UINT", "address": "D351", "comment": "有效触发次数"}
+  ],
+  "locals": [
+    {"name": "Previous", "type": "UINT", "comment": "上一次调用的触发状态"},
+    {"name": "Total", "type": "UINT", "comment": "跨扫描保存的累计值"},
+    {"name": "Counter", "type": "UINT", "comment": "跨扫描保存的触发次数"}
+  ],
+  "instances": [
+    {
+      "name": "Accumulator_A",
+      "comment": "第一实例 边沿累加",
+      "bindings": {
+        "Input": "D340",
+        "Input2": "D341",
+        "Input3": "D342",
+        "Output": "D350",
+        "Output2": "D351"
+      }
+    },
+    {
+      "name": "Accumulator_B",
+      "comment": "第二实例 独立状态",
+      "bindings": {
+        "Input": "D360",
+        "Input2": "D361",
+        "Input3": "D362",
+        "Output": "D370",
+        "Output2": "D371"
+      }
+    }
+  ]
+}

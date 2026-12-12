@@ -1,0 +1,8 @@
+{
+  "name": "SetResetDemo",
+  "rungs": [
+    {"contacts": [{"op": "LD", "address": "0.00"}], "set": "100.00"},
+    {"contacts": [{"op": "LD", "address": "0.01"}], "reset": "100.00"},
+    {"input": "100.00", "output": "100.01"}
+  ]
+}

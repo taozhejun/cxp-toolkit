@@ -1,0 +1,161 @@
+{
+  "name": "InstructionDataBatch",
+  "rungs": [
+    {
+      "comment": "初始化 MOVL源第1字十六进制1234",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&4660", "destination": "D3000"}
+    },
+    {
+      "comment": "初始化 MOVL源第2字十六进制5678",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&22136", "destination": "D3001"}
+    },
+    {
+      "comment": "初始化 XFER源第1字11",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&11", "destination": "D3100"}
+    },
+    {
+      "comment": "初始化 XFER源第2字22",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&22", "destination": "D3101"}
+    },
+    {
+      "comment": "初始化 XFER源第3字33",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&33", "destination": "D3102"}
+    },
+    {
+      "comment": "初始化 XFER源第4字44",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&44", "destination": "D3103"}
+    },
+    {
+      "comment": "初始化 XCHG第一字111",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&111", "destination": "D3130"}
+    },
+    {
+      "comment": "初始化 XCHG第二字222",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&222", "destination": "D3131"}
+    },
+    {
+      "comment": "初始化 BIN源原始字0123即BCD123",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&291", "destination": "D3200"}
+    },
+    {
+      "comment": "初始化 BCD源二进制123",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&123", "destination": "D3210"}
+    },
+    {
+      "comment": "初始化 FLT源有符号负12",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&65524", "destination": "D3220"}
+    },
+    {
+      "comment": "初始化 FLTL源第1字100000低字34464",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&34464", "destination": "D3230"}
+    },
+    {
+      "comment": "初始化 FLTL源第2字100000高字1",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&1", "destination": "D3231"}
+    },
+    {
+      "comment": "初始化 FIX源REAL12.75低字0",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&0", "destination": "D3240"}
+    },
+    {
+      "comment": "初始化 FIX源REAL12.75高字16716",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&16716", "destination": "D3241"}
+    },
+    {
+      "comment": "初始化 FIXL源REAL负12345.75低字59136",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&59136", "destination": "D3250"}
+    },
+    {
+      "comment": "初始化 FIXL源REAL负12345.75高字50752",
+      "contacts": [{"op": "LD", "address": "22.01"}],
+      "move": {"source": "&50752", "destination": "D3251"}
+    },
+    {
+      "comment": "MOVL双字传送 验证高低字顺序",
+      "contacts": [{"op": "LD", "address": "22.00"}],
+      "data": {"instruction": "MOVL", "source": "D3000", "destination": "D3010"}
+    },
+    {
+      "comment": "XFER四字块传送",
+      "contacts": [{"op": "LD", "address": "22.00"}],
+      "data": {"instruction": "XFER", "source": "D3100", "count": "#0004", "destination": "D3110"}
+    },
+    {
+      "comment": "BSET四字批量填充1234",
+      "contacts": [{"op": "LD", "address": "22.00"}],
+      "data": {"instruction": "BSET", "source": "&1234", "count": "#0004", "destination": "D3120"}
+    },
+    {
+      "comment": "XCHG交换两字",
+      "contacts": [{"op": "LD", "address": "22.00"}],
+      "data": {"instruction": "XCHG", "source": "D3130", "destination": "D3131"}
+    },
+    {
+      "comment": "BIN BCD0123转二进制123",
+      "contacts": [{"op": "LD", "address": "22.00"}],
+      "data": {"instruction": "BIN", "source": "D3200", "destination": "D3201"}
+    },
+    {
+      "comment": "BCD二进制123转BCD0123",
+      "contacts": [{"op": "LD", "address": "22.00"}],
+      "data": {"instruction": "BCD", "source": "D3210", "destination": "D3211"}
+    },
+    {
+      "comment": "FLT有符号16位负12转REAL",
+      "contacts": [{"op": "LD", "address": "22.00"}],
+      "data": {"instruction": "FLT", "source": "D3220", "destination": "D3221"}
+    },
+    {
+      "comment": "FLTL有符号32位100000转REAL",
+      "contacts": [{"op": "LD", "address": "22.00"}],
+      "data": {"instruction": "FLTL", "source": "D3230", "destination": "D3232"}
+    },
+    {
+      "comment": "FIX REAL12.75截断为INT12",
+      "contacts": [{"op": "LD", "address": "22.00"}],
+      "data": {"instruction": "FIX", "source": "D3240", "destination": "D3242"}
+    },
+    {
+      "comment": "FIXL REAL负12345.75截断为DINT负12345",
+      "contacts": [{"op": "LD", "address": "22.00"}],
+      "data": {"instruction": "FIXL", "source": "D3250", "destination": "D3252"}
+    }
+  ],
+  "symbols": [
+    {"name": "", "address": "D3000", "type": "DINT", "comment": "MOVL源双字按DINT显示"},
+    {"name": "", "address": "D3010", "type": "DINT", "comment": "MOVL目标双字按DINT显示"},
+    {"name": "", "address": "D3100", "type": "UINT", "comment": "XFER源起始字"},
+    {"name": "", "address": "D3110", "type": "UINT", "comment": "XFER目标起始字"},
+    {"name": "", "address": "D3120", "type": "UINT", "comment": "BSET填充起始字"},
+    {"name": "", "address": "D3130", "type": "UINT", "comment": "XCHG第一字"},
+    {"name": "", "address": "D3131", "type": "UINT", "comment": "XCHG第二字"},
+    {"name": "", "address": "D3200", "type": "UINT_BCD", "comment": "BIN源BCD0123"},
+    {"name": "", "address": "D3201", "type": "UINT", "comment": "BIN结果二进制123"},
+    {"name": "", "address": "D3210", "type": "UINT", "comment": "BCD源二进制123"},
+    {"name": "", "address": "D3211", "type": "UINT_BCD", "comment": "BCD结果BCD0123"},
+    {"name": "", "address": "D3220", "type": "INT", "comment": "FLT源有符号负12"},
+    {"name": "", "address": "D3221", "type": "REAL", "comment": "FLT结果REAL负12"},
+    {"name": "", "address": "D3230", "type": "DINT", "comment": "FLTL源32位100000"},
+    {"name": "", "address": "D3232", "type": "REAL", "comment": "FLTL结果REAL100000"},
+    {"name": "", "address": "D3240", "type": "REAL", "comment": "FIX源REAL12.75"},
+    {"name": "", "address": "D3242", "type": "INT", "comment": "FIX结果INT12"},
+    {"name": "", "address": "D3250", "type": "REAL", "comment": "FIXL源REAL负12345.75"},
+    {"name": "", "address": "D3252", "type": "DINT", "comment": "FIXL结果DINT负12345"}
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "name": "HoldEdgeBatch_v1",
+  "rungs": [
+    {
+      "comment": "原生KEEP 基本保持 23.00置位 23.01复位 复位优先",
+      "keep": {
+        "set": [
+          {
+            "op": "LD",
+            "address": "23.00"
+          }
+        ],
+        "reset": [
+          {
+            "op": "LD",
+            "address": "23.01"
+          }
+        ],
+        "destination": "213.00"
+      }
+    },
+    {
+      "comment": "原生KEEP 带启动许可 23.02置位须23.03许可 23.04复位",
+      "keep": {
+        "set": [
+          {
+            "op": "LD",
+            "address": "23.02"
+          },
+          {
+            "op": "AND",
+            "address": "23.03"
+          }
+        ],
+        "reset": [
+          {
+            "op": "LD",
+            "address": "23.04"
+          }
+        ],
+        "destination": "213.01"
+      }
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "23.05"
+        }
+      ],
+      "set": "213.02",
+      "comment": "SET before RSET"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "23.06"
+        }
+      ],
+      "reset": "213.02",
+      "comment": "RSET after SET - reset wins at scan end"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "23.07"
+        }
+      ],
+      "falling_pulse": "213.03",
+      "comment": "DIFD falling edge - one scan"
+    },
+    {
+      "contacts": [
+        {
+          "op": "LD",
+          "address": "213.03"
+        }
+      ],
+      "increment": "D3500",
+      "comment": "Count falling pulses for visible verification"
+    }
+  ],
+  "symbols": [
+    {
+      "name": "",
+      "address": "23.00",
+      "type": "BOOL",
+      "comment": "第一组KEEP置位"
+    },
+    {
+      "name": "",
+      "address": "23.01",
+      "type": "BOOL",
+      "comment": "第一组KEEP复位 ON时禁止置位"
+    },
+    {
+      "name": "",
+      "address": "23.02",
+      "type": "BOOL",
+      "comment": "第二组KEEP置位请求"
+    },
+    {
+      "name": "",
+      "address": "23.03",
+      "type": "BOOL",
+      "comment": "第二组置位许可 关闭不清除已保持状态"
+    },
+    {
+      "name": "",
+      "address": "23.04",
+      "type": "BOOL",
+      "comment": "第二组KEEP复位"
+    },
+    {
+      "name": "",
+      "address": "213.00",
+      "type": "BOOL",
+      "comment": "第一组KEEP保持结果"
+    },
+    {
+      "name": "",
+      "address": "213.01",
+      "type": "BOOL",
+      "comment": "第二组KEEP带置位许可结果"
+    },
+    {
+      "name": "",
+      "address": "23.05",
+      "type": "BOOL",
+      "comment": "SET request"
+    },
+    {
+      "name": "",
+      "address": "23.06",
+      "type": "BOOL",
+      "comment": "RSET request"
+    },
+    {
+      "name": "",
+      "address": "23.07",
+      "type": "BOOL",
+      "comment": "DIFD input"
+    },
+    {
+      "name": "",
+      "address": "213.02",
+      "type": "BOOL",
+      "comment": "SET RSET result"
+    },
+    {
+      "name": "",
+      "address": "213.03",
+      "type": "BOOL",
+      "comment": "DIFD one scan pulse"
+    },
+    {
+      "name": "",
+      "address": "D3500",
+      "type": "UINT",
+      "comment": "Falling edge count"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "definition": "SafetyPermit",
+  "language": "ladder",
+  "comment": "常开与常闭串联许可功能块",
+  "inputs": [
+    {"name": "Request", "type": "BOOL", "address": "0.00", "comment": "运行请求"},
+    {"name": "Stop", "type": "BOOL", "address": "0.01", "comment": "停止输入"}
+  ],
+  "outputs": [
+    {"name": "Permitted", "type": "BOOL", "address": "100.00", "comment": "请求且未停止"}
+  ],
+  "locals": [],
+  "ladder": {
+    "logic": {
+      "output": "Permitted",
+      "comment": "Request且Stop常闭时输出",
+      "contacts": [
+        {"name": "Request", "not": false, "and": false},
+        {"name": "Stop", "not": true, "and": true}
+      ]
+    }
+  },
+  "instances": [
+    {"name": "Series_A", "bindings": {"Request": "0.00", "Stop": "0.01", "Permitted": "100.00"}},
+    {"name": "Series_B", "bindings": {"Request": "0.02", "Stop": "0.03", "Permitted": "100.01"}}
+  ]
+}

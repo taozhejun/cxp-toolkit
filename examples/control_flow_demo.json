@@ -1,0 +1,26 @@
+{
+  "name": "ControlFlowDemo",
+  "rungs": [
+    {"contacts": [{"op": "LD", "address": "24.00"}], "interlock": true, "comment": "IL许可 OFF时联锁区域普通输出清零"},
+    {"input": "24.02", "output": "214.00", "comment": "IL区域普通输出"},
+    {"contacts": [{"op": "LD", "address": "P_On"}], "move": {"source": "D3400", "destination": "D3410"}, "comment": "IL区域数据传送 停用时保持"},
+    {"interlock_end": true, "comment": "IL区域结束 直接接母线"},
+    {"contacts": [{"op": "LD", "address": "24.01"}], "jump": 1, "comment": "JMP许可 OFF时跳过区域并保持输出"},
+    {"input": "24.02", "output": "214.01", "comment": "JMP区域普通输出"},
+    {"contacts": [{"op": "LD", "address": "P_On"}], "move": {"source": "D3400", "destination": "D3411"}, "comment": "JMP区域数据传送 停用时保持"},
+    {"jump_end": 1, "comment": "JMP区域结束 编号1 直接接母线"},
+    {"input": "24.03", "output": "214.02", "comment": "两个区域外的普通输出 验证结束后恢复执行"}
+  ],
+  "symbols": [
+    {"name": "", "address": "24.00", "type": "BOOL", "comment": "IL许可 ON执行 OFF联锁"},
+    {"name": "", "address": "24.01", "type": "BOOL", "comment": "JMP许可 ON执行 OFF跳过"},
+    {"name": "", "address": "24.02", "type": "BOOL", "comment": "两区域普通输出请求"},
+    {"name": "", "address": "24.03", "type": "BOOL", "comment": "区域外输出请求"},
+    {"name": "", "address": "214.00", "type": "BOOL", "comment": "IL区域普通输出"},
+    {"name": "", "address": "214.01", "type": "BOOL", "comment": "JMP区域普通输出"},
+    {"name": "", "address": "214.02", "type": "BOOL", "comment": "区域外普通输出"},
+    {"name": "", "address": "D3400", "type": "UINT", "comment": "手工写入的数据源"},
+    {"name": "", "address": "D3410", "type": "UINT", "comment": "IL区域传送结果"},
+    {"name": "", "address": "D3411", "type": "UINT", "comment": "JMP区域传送结果"}
+  ]
+}
